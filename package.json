@@ -1,0 +1,22 @@
+{
+  "name": "memoria-de-santa-maria-del-campo",
+  "version": "1.0.0",
+  "description": "Historia y recreación interactiva de Santa María del Campo, Burgos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:3d": "esbuild src/villa.js --bundle --target=es2020 --format=iife --minify --legal-comments=linked --outfile=web/js/villa.js",
+    "datos": "python3 herramientas/compilar.py",
+    "build": "npm run datos && npm run build:3d",
+    "start": "python3 herramientas/servidor.py",
+    "test": "python3 -m unittest discover -s tests && node tests/web.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.57.0",
+    "axe-core": "4.11.0"
+  }
+}

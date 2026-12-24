@@ -131,7 +131,8 @@ def datos(raiz=RAIZ):
     referencias = {ep["id"] for ep in episodios}
     for i, persona in lista(personas, "personas", opcional=True):
         ruta = f"personas.json[{i}]"
-        campos(persona, ruta, "id nombre rol texto", "episodios")
+        campos(persona, ruta, "id nombre rol texto", "episodios grupo" if "grupo" in persona else "episodios")
+        exigir(persona.get("grupo", "villa") in ("villa", "visitas", "arte"), ruta, "grupo desconocido")
         registrar(persona["id"], ruta)
         vistas = set()
         for _, ref in lista(persona["episodios"], ruta + ".episodios"):

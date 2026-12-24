@@ -1,0 +1,39 @@
+{
+  "origen": [
+    419380,
+    4664840
+  ],
+  "sistema": "ETRS89 / UTM 30N (EPSG:25830)",
+  "fecha_consulta": "2026-12-23",
+  "atribucion": "© OpenStreetMap contributors, ODbL 1.0. MDT05, minutas y ortofotos CC BY 4.0 scne.es.",
+  "entidades": {
+    "costana": "452289827",
+    "vega": "453374981",
+    "fuente": "455705133",
+    "cordon": "489937968",
+    "iglesia": "232807467",
+    "patio": "232807468"
+  },
+  "fuentes": {
+    "local.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-3.982,42.126,-3.968,42.135",
+      "sha256": "f85cd3832caae0774e0b3081a5b5829efd12faea0d794fc51b627c145f718d45"
+    },
+    "relieve.tif": {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(418580,420180)&SUBSET=y(4664040,4665640)&FORMAT=image/tiff",
+      "sha256": "992f7a810eafe92d3e240ae5128a3e029da56948bb8d7e5fc3aff756cae390f8"
+    },
+    "1956.jpg": {
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=418780,4664440,419980,4665240&WIDTH=2400&HEIGHT=1600&FORMAT=image/jpeg",
+      "sha256": "3810b4034ede7131b12c3e39d3e345de41f99b22065e1f513c03c2d2af3d7874"
+    },
+    "pnoa.jpg": {
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=418780,4664440,419980,4665240&WIDTH=2400&HEIGHT=1600&FORMAT=image/jpeg",
+      "sha256": "1fa5798c04b29ab37dd745f69a88e71be615259a39ea7cf3d66304ef1edcb3b4"
+    },
+    "minuta.jpg": {
+      "url": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=418780,4664440,419980,4665240&WIDTH=2400&HEIGHT=1600&FORMAT=image/jpeg",
+      "sha256": "b6178455f7185c9986183fac688a528353ff89d35f5888588fd1f82872deade5"
+    }
+  }
+}

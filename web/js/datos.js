@@ -1883,5 +1883,225 @@ window.ARCHIVO = {
       "id": 67179156
     }
   },
-  "personas": []
+  "personas": [
+    {
+      "id": "per-gregorio-mahamud",
+      "nombre": "Gregorio Mahamud Benito",
+      "rol": "Natural de la villa · 1813",
+      "texto": "Canónigo de Jaén y vocal de la Junta Superior de Burgos, fue elegido diputado por la provincia durante la guerra de la Independencia. Su nombre ocupa el segundo lugar entre los titulares en el documento electoral. La elección es posterior a la Constitución de Cádiz.",
+      "episodios": [
+        "con-mahamud"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-juan-martin",
+      "nombre": "Juan Martín",
+      "rol": "Una viña junto al camino · 1269",
+      "texto": "Un negocio con el cabildo de Covarrubias nos ha dejado su nombre y el de su suegro. Juan Martín entregó una viña y recibió un solar. El documento conserva la memoria de una calle a través de sus vecinos.",
+      "episodios": [
+        "med-vinedo"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-domingo-perez",
+      "nombre": "Domingo Pérez y doña Urraca",
+      "rol": "Una familia y un sello · 1311",
+      "texto": "El nombre de Urraca permite reconocer a su hijo en un trato con Covarrubias. La descripción de aquel pergamino conserva otra imagen de la comunidad, la Virgen y el Niño en el sello de cera del concejo.",
+      "episodios": [
+        "med-sello"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-alonso-testigo",
+      "nombre": "Alonso Fernández",
+      "rol": "Vecino y testigo · 1432",
+      "texto": "Era hijo de Domingo Fernández de Barrio. Compareció en El Moral para dar fe de un acuerdo que afectaba a otro pueblo. Su vecindad quedó consignada al lado de su filiación.",
+      "episodios": [
+        "med-alonso"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-fernando-aguado",
+      "nombre": "Fernando Aguado",
+      "rol": "Vecino y maestro de obras · 1527",
+      "texto": "Cuando el concejo buscó quién podría hacer la nueva torre, este vecino ofreció un precio más bajo. Su oferta marcó las condiciones económicas que aceptó después Diego de Siloé.",
+      "episodios": [
+        "mod-torre"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-universidad",
+      "nombre": "Alonso Fernández, Francisco de León y Pedro Fernández",
+      "rol": "Grados en Salamanca · 1539–1541",
+      "texto": "Los libros de grados vinculan el topónimo con estudios de Medicina, Derecho Canónico y Derecho Civil. La atribución a la diócesis burgalesa procede de la investigadora que ordenó los asientos. La coincidencia de nombre con el testigo de 1432 no acredita ningún parentesco.",
+      "episodios": [
+        "mod-salamanca"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-pasajeros",
+      "nombre": "Diego Rubio, Miguel Moreno y Martín Gento",
+      "rol": "Pasajeros a Indias · 1577–1628",
+      "texto": "En los expedientes de la Casa de la Contratación, Diego y Miguel aparecen como vecinos y Martín como natural. Los tres se preparaban para viajar. Los papeles de embarque no cuentan qué ocurrió al otro lado del océano.",
+      "episodios": [
+        "mod-rubio",
+        "mod-pasajeros"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-memoria",
+      "nombre": "Perfecto Francés, Elcónides de la Torre y Estanislao Lara",
+      "rol": "Memoria de Estépar · 1936",
+      "texto": "Los tres nacieron en Santa María del Campo. En 1936 vivían en tres localidades distintas. La documentación penitenciaria y el estudio de la represión permiten seguir sus trayectorias hasta la saca del 7 de octubre.",
+      "episodios": [
+        "con-estepar"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-lita",
+      "nombre": "Lita y la familia Ruiz",
+      "rol": "Una habitación y una mesa · 1969 y 1985",
+      "texto": "La familia acogió a Gregorio Peces-Barba durante su confinamiento. Dieciséis años después, cuando volvió a la villa como presidente del Congreso, en casa de Lita lo esperaban para comer costillas con arroz.",
+      "episodios": [
+        "con-destierro",
+        "con-vuelta"
+      ],
+      "grupo": "villa"
+    },
+    {
+      "id": "per-juana",
+      "nombre": "Juana I de Castilla",
+      "rol": "Reina de Castilla · 1507",
+      "texto": "En viaje con los restos de Felipe I, la reina se detuvo en la villa. Aquí siguieron expidiéndose documentos en su nombre. La presencia de la corte tiene respaldo documental. La identificación de la casa donde durmió pertenece a la memoria oral.",
+      "episodios": [
+        "mod-corte",
+        "mod-sobrecarta",
+        "mod-cordon"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-juan-segundo",
+      "nombre": "Juan II de Castilla",
+      "rol": "El cerco de Palenzuela · 1451",
+      "texto": "La villa sirvió de alojamiento al rey durante la campaña de Palenzuela. Los documentos sobre el cerco también permiten escuchar a quienes tuvieron que sostener los gastos de aquellos meses.",
+      "episodios": [
+        "med-juan-ii"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-fernando",
+      "nombre": "Fernando el Católico",
+      "rol": "Audiencia de la corte · 1507",
+      "texto": "El 15 de septiembre escuchó en Santa María a los procuradores de Toledo, Córdoba y Granada. Habían venido a tratar cuestiones relativas al funcionamiento de la Inquisición.",
+      "episodios": [
+        "mod-corte"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-cisneros",
+      "nombre": "Francisco Jiménez de Cisneros",
+      "rol": "Una carta a Toledo · 1507",
+      "texto": "Desde Santa María, el cardenal escribió al cabildo toledano sobre la forma de votar. La imposición del capelo tuvo lugar en la vecina Mahamud. Una carta y una ceremonia sitúan al mismo hombre en dos pueblos.",
+      "episodios": [
+        "mod-cisneros"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-carlos",
+      "nombre": "Carlos I",
+      "rol": "Dos estancias · 1520 y 1523",
+      "texto": "El hijo de Juana pasó la noche en la villa en febrero de 1520. Regresó en agosto de 1523 desde Torquemada. Los itinerarios dan las fechas y las comidas, aunque no permiten señalar con certeza la casa en que se alojó.",
+      "episodios": [
+        "mod-carlos",
+        "mod-carlos1523"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-peces-barba",
+      "nombre": "Gregorio Peces-Barba",
+      "rol": "Confinamiento y regreso · 1969–1985",
+      "texto": "El abogado fue confinado en Santa María por la dictadura franquista durante el estado de excepción. Regresó en 1985 acompañado por su madre. La crónica del regreso guarda detalles de aquellos días y de las personas que le abrieron su casa.",
+      "episodios": [
+        "con-destierro",
+        "con-vuelta"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-siloe",
+      "nombre": "Diego de Siloé y Juan de Salas",
+      "rol": "Artífices de la torre · Siglo XVI",
+      "texto": "El primero presentó la traza, aceptó las condiciones de la puja y firmó el encargo en diciembre de 1527. El segundo continuó la obra y afrontó el cambio que le dio mayor altura. La coronación que vemos hoy se reformó siglos después.",
+      "episodios": [
+        "mod-torre",
+        "mod-salas",
+        "mod-remate"
+      ],
+      "grupo": "arte"
+    },
+    {
+      "id": "per-mecenas",
+      "nombre": "María de Herrera y Francisco de Barahona",
+      "rol": "Mecenazgo y tierras · Siglo XVI",
+      "texto": "Sus efigies yacen en la Asunción. El matrimonio también aparece en los papeles de la compra de Torremoronta por el concejo, una operación que abarcaba molinos, prados y viñas.",
+      "episodios": [
+        "mod-mecenas",
+        "mod-torremoronta"
+      ],
+      "grupo": "arte"
+    },
+    {
+      "id": "per-berruguete",
+      "nombre": "Pedro Berruguete",
+      "rol": "Pintura en la Asunción",
+      "texto": "Dos episodios de la vida de san Juan Bautista se atribuyen al pintor. La presencia de una tabla en la parroquia habla de su colección. Para afirmar una estancia del artista haría falta otra prueba.",
+      "episodios": [
+        "mod-mecenas"
+      ],
+      "grupo": "arte"
+    },
+    {
+      "id": "per-noguero",
+      "nombre": "José de Noguero",
+      "rol": "El oficio de relojero · 1798",
+      "texto": "Aceptó terminar el reloj de la torre que había dejado otro artesano. Nueve mil reales de vellón fue la suma acordada. El documento conserva el compromiso y deja abierta la fecha en que empezó a dar la hora.",
+      "episodios": [
+        "mod-reloj"
+      ],
+      "grupo": "arte"
+    },
+    {
+      "id": "per-lamperez",
+      "nombre": "Vicente Lampérez y Romea",
+      "rol": "Arquitecto y viajero · 1920",
+      "texto": "Observó los arcos, las calles y la iglesia con ojos de arquitecto. Sus notas de excursión permiten comparar lo que vio a comienzos del siglo XX con las fotografías y los planos que hoy podemos consultar.",
+      "episodios": [
+        "con-excursion"
+      ],
+      "grupo": "arte"
+    },
+    {
+      "id": "per-candeira",
+      "nombre": "Constantino Candeira",
+      "rol": "Fotografía patrimonial · 1935",
+      "texto": "En su colección se conservan ocho imágenes fechadas el mismo día. El recorrido pasa por las portadas, sube por los cuerpos de la torre y acaba en una casa de la villa.",
+      "episodios": [
+        "con-fotos"
+      ],
+      "grupo": "arte"
+    }
+  ]
 };
