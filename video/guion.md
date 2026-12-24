@@ -37,7 +37,7 @@ En el siglo XIV, varias familias de Negrillos buscaron refugio aquí. Una carta 
 - 01:23 · Recreación interpretativa · 1507
 - 01:37 · 15 de septiembre de 1507 · Toledo, Córdoba y Granada
 
-La carta de 1335 recoge una petición posterior al traslado de las familias. La escena entre 01:23 y 01:31 interpreta la villa en 1507. Las fuentes avalan la presencia de la corte y el campanario anterior, pero se desconoce la forma exacta de muchas casas.
+La carta de 1335 recoge una petición posterior al traslado de las familias. La escena entre 01:23 y 01:31 interpreta la villa durante la estancia de la corte. El contrato de 1527 menciona un campanario anterior. La maqueta supone que ya existía en 1507. Desconocemos la forma exacta de muchas casas.
 
 **Referencias del capítulo**
 
@@ -80,7 +80,7 @@ La tradición local señala la Casa del Cordón. La documentación de la corte p
 - 02:48 · 2 de octubre de 1610 · El duque de Lerma compra la jurisdicción de la villa.
 - 02:56 · 1631   ·   Censo de la Sal · 370 vecinos, 1.299 personas. Para repartir la sal también se contaba el ganado.
 - 03:06 · 1787   ·   Censo de Floridablanca · De los 1.203 habitantes, 237 aún no habían cumplido siete años.
-- 03:16 · 1846   ·   Diccionario de Madoz · Dos escuelas de primeras letras. El maestro cobraba 2.000 reales al año y la maestra, 500.
+- 03:16 · 1846   ·   Diccionario de Madoz · Dos escuelas de primeras letras. Al año se asignaban 2.000 reales al maestro y 500 a la maestra.
 
 Interludio de 38 segundos con música y cuatro textos en pantalla. El Censo de la Sal separa las unidades vecinales de las personas. La columna de ganado menor incluye 3.600 cabezas sin precisar su especie. En Floridablanca se leen el total de habitantes y la primera franja de edad. Madoz describe las dotaciones anuales de las dos escuelas.
 

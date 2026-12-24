@@ -34,7 +34,8 @@ las dataciones aproximadas o discutidas. El campo `anio` es un entero entre 1 y
 | Fichero en `datos/` | Contenido |
 | --- | --- |
 | `medievo.json`, `moderna.json`, `contemporanea.json` | Cada uno contiene una lista de episodios con `id`, `fecha`, `anio`, `titulo`, `texto`, `certeza` y `fuentes`. |
-| `personas.json` | Lista opcional. Cada persona tiene `id`, `nombre`, `rol`, `texto` y una lista `episodios` con uno o más identificadores existentes, sin repetir. Si falta el fichero, se usa una lista vacía. |
+| `personas.json` | Lista opcional. Cada persona tiene `id`, `nombre`, `rol`, `texto` y una lista `episodios` con uno o más identificadores existentes, sin repetir. El campo opcional `grupo` admite `villa` (por defecto), `visitas` o `arte`. Si falta el fichero, se usa una lista vacía. |
+| `catalogo.json` | Descripciones de PARES con `id`, `fecha`, `titulo`, `texto`, `archivo`, `signatura`, `url` y `tipo` (Ficha o Lista). Se mantienen aparte de los episodios. Actualiza también [el inventario](../investigacion/inventario.md) al revisar las referencias. |
 | `poblacion.json` | Lista de registros con `anio`, `habitantes` (entero no negativo), `fuente` (URL) y `serie` (`censo` o `padron`). Se admite un registro por serie y año. Cada fila tiene su ancla, por ejemplo `#padron-2021`. |
 | `fotografias.json` | Objeto cuyas claves corresponden a los nombres de las imágenes en `web/imagenes/` sin la extensión `.webp`. Cada valor contiene `autor`, `titulo`, `licencia`, `urlLicencia`, `fuente` (URL), `fecha` e `id` numérico único. Una clave como `torre` se cita con `#foto-torre`. |
 
@@ -48,7 +49,7 @@ y relato requieren revisión editorial.
 ## Dos ediciones a partir de los mismos datos
 
 - `web/js/datos.js` define `window.ARCHIVO` con `episodios`, `poblacion`,
-  `fotografias` y `personas`. Cada episodio recibe el `periodo` del nombre de
+  `fotografias`, `catalogo` y `personas`. Cada episodio recibe el `periodo` del nombre de
   su archivo. Se ordenan por `anio` y, en caso de empate, conservan el orden
   de entrada. La portada puede cargar el guion mediante una ruta relativa al
   abrirse con doble clic, sin peticiones de red a los JSON.

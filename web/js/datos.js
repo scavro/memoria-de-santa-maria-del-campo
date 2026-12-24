@@ -947,7 +947,7 @@ window.ARCHIVO = {
       "fecha": "1846",
       "anio": 1846,
       "titulo": "Una cuarta parte para la maestra",
-      "texto": "Un maestro con 2.000 reales al año y una maestra con 500. Así describe el diccionario de Pascual Madoz las dos escuelas de primeras letras de Santa María del Campo. Calcula que a la de niños acudía un centenar de alumnos. De las niñas dice que eran muy pocas, sin dar una cifra. Había además una cátedra de latinidad con unos ochenta o cien estudiantes. La desigualdad queda escrita en la misma página que las oportunidades de aprender.",
+      "texto": "Una dotación de 2.000 reales al año para el maestro y de 500 para la maestra. Así describe el diccionario de Pascual Madoz las dos escuelas de primeras letras de Santa María del Campo. Calcula que a la de niños acudía un centenar de alumnos. De las niñas dice que eran muy pocas, sin dar una cifra. Había además una cátedra de latinidad con unos ochenta o cien estudiantes. La desigualdad queda escrita en la misma página que las oportunidades de aprender.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -1132,7 +1132,7 @@ window.ARCHIVO = {
       "fecha": "1969",
       "anio": 1969,
       "titulo": "Un abogado confinado en la villa",
-      "texto": "Durante el estado de excepción de 1969, la dictadura franquista detuvo al abogado Gregorio Peces-Barba y lo confinó en Santa María del Campo. La familia Ruiz le preparó una habitación donde estudiar. Años después, una crónica recogió el recuerdo de sus salidas a misa y a la centralita de teléfonos. El huésped de aquella casa acabaría siendo uno de los ponentes de la Constitución de 1978.",
+      "texto": "Durante el estado de excepción de 1969, la dictadura franquista detuvo al abogado Gregorio Peces-Barba y lo confinó en Santa María del Campo. La familia Ruiz le preparó una habitación donde estudiar. En 1985 los vecinos recordaban sus salidas a misa y a la centralita de teléfonos. Contaron a la periodista Lola Galán que, entre otros, le habían visitado el escritor Miguel Delibes y Joaquín Ruiz-Giménez. El huésped de aquella casa acabaría siendo uno de los ponentes de la Constitución de 1978.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -1143,7 +1143,7 @@ window.ARCHIVO = {
         {
           "titulo": "Lola Galán · Peces-Barba vuelve al pueblo de su destierro 16 años después",
           "url": "https://elpais.com/diario/1985/03/24/espana/480466824_850215.html",
-          "localizador": "El País, 24 de marzo de 1985. Crónica escrita en Santa María del Campo."
+          "localizador": "El País, 24 de marzo de 1985. Crónica escrita en Santa María del Campo. Testimonios sobre los visitantes en el último párrafo."
         }
       ],
       "periodo": "contemporanea"
@@ -1974,6 +1974,17 @@ window.ARCHIVO = {
   },
   "personas": [
     {
+      "id": "per-pedro-mahamud",
+      "nombre": "Pedro Mahamud Aguado",
+      "rol": "Premios para las niñas · 1763",
+      "texto": "En su testamento dejó una fundación para premiar a las niñas más aplicadas de la escuela. En 1944 una orden ministerial resumió esa voluntad y encomendó el patronato al alcalde, al párroco y al maestro. Queda por saber qué alumnas recibieron los premios.",
+      "episodios": [
+        "mod-testamento",
+        "con-premios1944"
+      ],
+      "grupo": "villa"
+    },
+    {
       "id": "per-gregorio-mahamud",
       "nombre": "Gregorio Mahamud Benito",
       "rol": "Natural de la villa · 1813",
@@ -2078,10 +2089,20 @@ window.ARCHIVO = {
       "grupo": "visitas"
     },
     {
+      "id": "per-haro",
+      "nombre": "El conde de Haro",
+      "rol": "Una cita de hombres de armas · 1444",
+      "texto": "Tras escapar de un intento de captura, el conde reunió a sus hombres en Santa María. Se le sumaron el conde de Castañeda y Pedro Sarmiento. La crónica sitúa la mediación del príncipe Enrique cerca de la villa.",
+      "episodios": [
+        "med-haro"
+      ],
+      "grupo": "visitas"
+    },
+    {
       "id": "per-juan-segundo",
       "nombre": "Juan II de Castilla",
       "rol": "El cerco de Palenzuela · 1451",
-      "texto": "La villa sirvió de alojamiento al rey durante la campaña de Palenzuela. Los documentos sobre el cerco también permiten escuchar a quienes tuvieron que sostener los gastos de aquellos meses.",
+      "texto": "En diciembre de 1451 el rey y el condestable Álvaro de Luna se alojaron en Santa María. Aquí se preparó la ocupación de un monasterio próximo a Palenzuela. Los testimonios del año siguiente mencionan a quienes sostuvieron el cerco.",
       "episodios": [
         "med-juan-ii"
       ],
@@ -2123,6 +2144,17 @@ window.ARCHIVO = {
       "nombre": "Gregorio Peces-Barba",
       "rol": "Confinamiento y regreso · 1969–1985",
       "texto": "El abogado fue confinado en Santa María por la dictadura franquista durante el estado de excepción. Regresó en 1985 acompañado por su madre. La crónica del regreso guarda detalles de aquellos días y de las personas que le abrieron su casa.",
+      "episodios": [
+        "con-destierro",
+        "con-vuelta"
+      ],
+      "grupo": "visitas"
+    },
+    {
+      "id": "per-visitas-1969",
+      "nombre": "Miguel Delibes y Joaquín Ruiz-Giménez",
+      "rol": "Visitas recordadas por los vecinos · 1969",
+      "texto": "Los vecinos los recordaban entre quienes visitaron a Gregorio Peces-Barba durante su confinamiento. La periodista Lola Galán recogió el recuerdo en 1985. Según aquel relato, la Guardia Civil anotaba las matrículas de los coches que llegaban de fuera.",
       "episodios": [
         "con-destierro",
         "con-vuelta"
@@ -2191,6 +2223,88 @@ window.ARCHIVO = {
         "con-fotos"
       ],
       "grupo": "arte"
+    }
+  ],
+  "catalogo": [
+    {
+      "id": "pares-torremoronda",
+      "fecha": "1497",
+      "titulo": "El proceso con el señor de Torremoronda",
+      "texto": "Una minuta encarga al juez Alonso de Sepúlveda dictar sentencia entre Santa María del Campo y Francisco de Barahona. El topónimo de la finca y el nombre del señor permiten identificar a la villa.",
+      "archivo": "Archivo General de Simancas",
+      "signatura": "CRC,755,3, apartado 7",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/678179",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-pinelo",
+      "fecha": "20 de septiembre de 1507",
+      "titulo": "El sueldo de Lorenzo Pinelo",
+      "texto": "La asignación se fecha en Santa María del Campo. La ficha asocia el lugar a Burgos. Quedan sin determinar el domicilio del beneficiario y el lugar de pago.",
+      "archivo": "Archivo General de Indias",
+      "signatura": "INDIFERENTE,1961,L.1,F.2R",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/312047",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-alcabalas",
+      "fecha": "1542–1544",
+      "titulo": "Una renta sobre las alcabalas",
+      "texto": "Catalina Figueroa y sus hijas Teresa y Mencía pidieron a Alonso de Quintanilla una escritura de venta de un juro. Parte de su renta procedía de las alcabalas de la villa burgalesa. Los litigantes eran de Medina del Campo.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "PL CIVILES,PÉREZ ALONSO (F),CAJA 663,7",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/220653",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-adelantamiento",
+      "fecha": "1567",
+      "titulo": "El concejo y los oficiales del Adelantamiento de Burgos",
+      "texto": "El índice de décimas judiciales identifica a la villa y a la otra parte, el alcalde mayor y los alguaciles. El título se interrumpe antes de detallar la pretensión.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "PL CIVILES,ALONSO RODRÍGUEZ (F),CAJA 2869,2",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/find?archivo=8&idAut=101994&idEP=-1&nomAut=D%C3%A9cimas+%28tasa+judicial%29&tipoAsocAut=1",
+      "tipo": "Lista"
+    },
+    {
+      "id": "pares-propios",
+      "fecha": "Hacia 1702–1710",
+      "titulo": "Acuerdos sobre bienes de propios",
+      "texto": "El índice geográfico remite expresamente a la villa burgalesa. La misma descripción menciona Matienzo, Nicolás de Olivares y el monte de Gosmellante. Falta distinguir qué operación correspondía a cada lugar.",
+      "archivo": "Archivo Histórico de la Nobleza",
+      "signatura": "BORNOS,C.803,D.16",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3987623",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-redencion",
+      "fecha": "Abril de 1752",
+      "titulo": "Un vecino ante la Chancillería",
+      "texto": "Pedro Manuel Díez, de Santa María del Campo (Burgos), figura frente al presbítero Marcelo Juárez en el índice de redención de censos. El censo es aquí una carga económica.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "REGISTRO DE EJECUTORIAS,CAJA 3220,66",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/find?archivo=8&idAut=102658&idEP=-1&idFI=18&idN=20&nomAut=Redenci%C3%B3n+de+censos&tipoAsocAut=1",
+      "tipo": "Lista"
+    },
+    {
+      "id": "pares-palomar",
+      "fecha": "1786",
+      "titulo": "Una casa con corral y palomar",
+      "texto": "Agustín Román litigó con José Santos García y otros por la devolución de una casa y otros bienes del término. Todos constan como vecinos de la villa burgalesa.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "PL CIVILES,FERNANDO ALONSO (D),CAJA 335,1",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2582947",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-retortillo",
+      "fecha": "1803",
+      "titulo": "Retortillo y la justicia de la villa",
+      "texto": "Una causa por desacato relaciona al administrador Francisco Alonso Roldán y al alcalde ordinario Bernardino Mahamud. La ficha coloca la granja bajo jurisdicción de Santa María del Campo (Burgos).",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "SALAS DE LO CRIMINAL,CAJA 1492,5",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12631923",
+      "tipo": "Ficha"
     }
   ]
 };

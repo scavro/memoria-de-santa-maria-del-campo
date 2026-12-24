@@ -7,7 +7,7 @@ colors:
   papel: "#f7f5ed"
   trigo: "#eac98a"
   bronce: "#78501b"
-  agua: "#25565b"
+  primary: "#25565b"
 typography:
   titulo:
     fontFamily: "Cormorant Garamond, Georgia, serif"
@@ -23,6 +23,15 @@ rounded:
 components:
   portada:
     backgroundColor: "{colors.noche}"
+    textColor: "{colors.papel}"
+  accion:
+    backgroundColor: "{colors.trigo}"
+    textColor: "{colors.noche}"
+  enlace:
+    backgroundColor: "{colors.papel}"
+    textColor: "{colors.bronce}"
+  seleccion:
+    backgroundColor: "{colors.primary}"
     textColor: "{colors.papel}"
   lectura:
     backgroundColor: "{colors.papel}"

@@ -28,6 +28,13 @@ function verFicha(id){
    (conexion.length?'<h3>Personas relacionadas</h3>'+conexion.map(p=>'<button class="resultado" data-persona="'+p.id+'">'+esc(p.nombre)+icon('flecha')+'</button>').join(''):'')+
    '<p class="fuente"><a href="archivo/index.html#'+id+'">Abrir en la edición de lectura</a></p>');
 }
+function verRegistro(id){
+ const r=catalogo.find(x=>x.id===id);if(!r)return;
+ dialogo(r.titulo,'<p class="relato-fecha">'+esc(r.fecha)+' · Referencia de catálogo</p><p class="prosa">'+esc(r.texto)+'</p>'+
+   '<h3>'+esc(r.archivo)+'</h3><div class="fuente">'+externo(r.url,r.signatura)+'<small>'+esc(r.tipo)+' del Portal de Archivos Españoles · Ministerio de Cultura</small></div>'+
+   '<p>Se ha consultado la descripción indexada. Queda pendiente leer el documento original. Si el portal limita el acceso, busca por la signatura en el archivo indicado.</p>'+
+   '<p class="fuente"><a href="archivo/index.html#'+id+'">Abrir en la edición de lectura</a></p>');
+}
 function verPersona(id){
  const p=personas.find(n=>n.id===id);if(!p)return;
  dialogo(p.nombre,'<p class="relato-fecha">'+esc(p.rol)+'</p><p class="prosa">'+esc(p.texto)+'</p><h3>Episodios y fuentes</h3><div class="fichas">'+p.episodios.map(enlaceFicha).join('')+'</div>');
@@ -57,12 +64,13 @@ const normal=s=>s.toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u03
 const items=[
  ...episodios.map(f=>({tipo:'ficha',categoria:f.periodo,id:f.id,titulo:f.titulo,meta:f.fecha+' · '+f.certeza,texto:f.texto,otros:f.fuentes.map(s=>s.titulo+' '+s.localizador).join(' ')})),
  ...personas.map(p=>({tipo:'persona',categoria:'personas',id:p.id,titulo:p.nombre,meta:p.rol,texto:p.texto})),
+ ...catalogo.map(r=>({tipo:'registro',categoria:'pares',id:r.id,titulo:r.titulo,meta:r.fecha+' · PARES · Catálogo',texto:r.texto,otros:r.archivo+' '+r.signatura})),
  ...Object.entries(fotografias).map(([k,f])=>({tipo:'imagen',categoria:'fotos',id:k,titulo:nombresFoto[k]||f.titulo,meta:'Fotografía · '+f.autor,texto:f.titulo}))
 ];
 for(const item of items)item.indice=normal([item.titulo,item.meta,item.texto,item.otros].join(' '));
 function buscador(){
  dialogo('Buscar en el archivo','<div class="campo">'+icon('lupa')+'<input autocomplete="off" type="text" inputmode="search" aria-label="Palabras, años, lugares o personas" id="q" placeholder="Prueba con Juana, 1269 o Escuderos"><button aria-label="Borrar búsqueda" id="limpia" hidden>'+icon('cerrar')+'</button></div><div class="filtros" id="tipos" role="group" aria-label="Filtrar el archivo">'+
-    Object.entries({todos:'Todo',medievo:'Edad Media',moderna:'Edad Moderna',contemporanea:'Edad Contemporánea',personas:'Personas',fotos:'Fotos'}).map(([k,n])=>'<button data-tipo="'+k+'" aria-pressed="'+(k==='todos')+'">'+n+'</button>').join('')+
+    Object.entries({todos:'Todo',medievo:'Edad Media',moderna:'Edad Moderna',contemporanea:'Edad Contemporánea',personas:'Personas',pares:'PARES',fotos:'Fotos'}).map(([k,n])=>'<button data-tipo="'+k+'" aria-pressed="'+(k==='todos')+'">'+n+'</button>').join('')+
     '</div><p role="status" id="cuantos" class="nota"></p><div id="resultados"></div><button id="mas" class="mas">Mostrar más</button>','busqueda');
  const q=$('#q'),mas=$('#mas');
  let tipo='todos',resultados=[],num=0;
@@ -86,8 +94,8 @@ function buscador(){
 }
 const fuenteTexto='<p class="prosa">En 1269 podemos situar con seguridad un intercambio de tierras en la villa. La mención de un camino en los fueros de Palenzuela y el topónimo Campo en 1078 requieren cautela. No hemos encontrado un fundador acreditado.</p>'+
  '<p>La edición distingue el documento original, su copia, la transcripción impresa y la ficha de catálogo. Cada episodio identifica el grado de certeza y enlaza las referencias por página, signatura o registro.</p>'+
- '<h3>Cuadernos de investigación</h3><ul>'+[['medievo','Los orígenes y la Edad Media'],['moderna','La corte, la iglesia y las familias'],['contemporanea','De las escuelas a la memoria reciente'],['inventario','Inventario de archivos y expedientes'],['maqueta','Cómo se ha interpretado la villa de 1507']].map(([k,n])=>'<li>'+externo(repo+'/blob/main/investigacion/'+k+'.md',n)+'</li>').join('')+'</ul>'+
- '<h3>Qué queda abierto</h3><p>Un catálogo permite localizar una pieza aunque no muestre sus folios. Hay fondos municipales y parroquiales sin consulta digital completa. Las fichas de '+externo('https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=26787','Archivo Municipal')+' y '+externo('https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=76044','Archivo Parroquial')+' son puntos de partida.</p>'+
+ '<h3>Signaturas en PARES</h3><p>El buscador reúne también descripciones de expedientes de Simancas, Indias, la Chancillería de Valladolid y el Archivo Histórico de la Nobleza. <a href="archivo/index.html#catalogo">Consultar las signaturas</a>.</p><h3>Cuadernos de investigación</h3><ul>'+[['medievo','Los orígenes y la Edad Media'],['moderna','La corte, la iglesia y las familias'],['contemporanea','De las escuelas a la memoria reciente'],['inventario','Inventario de archivos y expedientes'],['maqueta','Cómo se ha interpretado la villa de 1507']].map(([k,n])=>'<li>'+externo(repo+'/blob/main/investigacion/'+k+'.md',n)+'</li>').join('')+'</ul>'+
+ '<h3>Qué queda abierto</h3><p>Un catálogo permite localizar una pieza aunque no muestre sus folios. Hay fondos municipales y parroquiales sin consulta digital completa. Las fichas de '+externo('https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=26787','Archivo Municipal')+' y '+externo('https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=26788','Archivo Parroquial')+' son puntos de partida.</p>'+
  '<p>Algunos portales limitan las descargas o exigen una sesión. Si un enlace falla, busca por el identificador de la referencia. '+externo(repo+'/blob/main/control/contraste.md','Consultar la revisión histórica')+'.</p>';
 $('#fuentes').onclick=()=>dialogo('Archivos y método',fuenteTexto);
 $('#creditos').onclick=()=>dialogo('Créditos y licencias','<p class="prosa">Memoria de Santa María del Campo es un proyecto independiente de historia local, elaborado con asistencia de inteligencia artificial. Edición de diciembre de 2026.</p><h3>Imágenes y facsímiles</h3><p>'+credito('portada')+'</p><p>Las fotos proceden de Wikimedia Commons. Cada imagen de la galería enlaza la obra, su autor y licencia original. '+externo('archivo/index.html#fotografias','Ver todos los créditos')+'.</p><p>'+credito('cov251')+'</p><h3>Cartografía y modelo</h3><p>Calles y edificios © '+externo('https://www.openstreetmap.org/copyright/es','colaboradores de OpenStreetMap')+', ODbL 1.0. Relieve MDT05 y ortofotos del IGN, CC BY 4.0 scne.es. Motor '+externo('licencias/Three-MIT.txt','Three.js')+'.</p><h3>Documental</h3><p>Voz sintética original y música instrumental generadas con Sound. El capítulo de los censos se presenta con música y textos en pantalla. '+externo(repo+'/blob/main/video/guion.md','Guion y créditos por plano')+'.</p><h3>Tipografías</h3><p>'+['Cormorant Garamond','EB Garamond','Source Sans 3'].map(n=>externo('licencias/'+n.toLowerCase().replaceAll(' ','')+'-OFL.txt',n)).join(' · ')+' · SIL Open Font License.</p>');
@@ -107,6 +115,7 @@ document.addEventListener('click',e=>{
  const d=b.dataset;
  if('buscar' in d)buscador();
  else if(d.ficha)verFicha(d.ficha);
+ else if(d.registro)verRegistro(d.registro);
  else if(d.persona)verPersona(d.persona);
  else if(d.imagen)verImagen(d.imagen);
  else if(d.mapa)verImagen(d.mapa,true);

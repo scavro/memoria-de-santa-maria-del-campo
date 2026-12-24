@@ -4,6 +4,7 @@ Tiempos absolutos, en segundos. Esos tiempos ya descuentan la locución
 duplicada de la casa del Cordón. No se precisa un servicio de transcripción.
 """
 from pathlib import Path
+import json
 from sonido import CAPITULOS, DURACION, CACHE
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -90,6 +91,9 @@ def escribir():
         vtt+=f'{marca(a)} --> {marca(b)}\n'+frase.replace('|','\n')+'\n\n'
         anterior=b
     (MEDIA/'villa.vtt').write_text(vtt,encoding='utf-8')
+    # Al abrir la página desde el disco, el navegador puede bloquear la pista VTT local.
+    (MEDIA.parent/'js'/'subtitulos.js').write_text(
+        'window.SUBTITULOS=' + json.dumps(vtt,ensure_ascii=False) + ';\n', encoding='utf-8')
     meta=';FFMETADATA1\ntitle=Memoria de Santa María del Campo\n'
     meta+='comment=https://scavro.github.io/memoria-de-santa-maria-del-campo/\n'
     for i,(inicio,titulo) in enumerate(CAPITULOS):

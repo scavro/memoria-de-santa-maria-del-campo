@@ -1,5 +1,16 @@
 [
   {
+    "id": "per-pedro-mahamud",
+    "nombre": "Pedro Mahamud Aguado",
+    "rol": "Premios para las niñas · 1763",
+    "texto": "En su testamento dejó una fundación para premiar a las niñas más aplicadas de la escuela. En 1944 una orden ministerial resumió esa voluntad y encomendó el patronato al alcalde, al párroco y al maestro. Queda por saber qué alumnas recibieron los premios.",
+    "episodios": [
+      "mod-testamento",
+      "con-premios1944"
+    ],
+    "grupo": "villa"
+  },
+  {
     "id": "per-gregorio-mahamud",
     "nombre": "Gregorio Mahamud Benito",
     "rol": "Natural de la villa · 1813",
@@ -104,10 +115,20 @@
     "grupo": "visitas"
   },
   {
+    "id": "per-haro",
+    "nombre": "El conde de Haro",
+    "rol": "Una cita de hombres de armas · 1444",
+    "texto": "Tras escapar de un intento de captura, el conde reunió a sus hombres en Santa María. Se le sumaron el conde de Castañeda y Pedro Sarmiento. La crónica sitúa la mediación del príncipe Enrique cerca de la villa.",
+    "episodios": [
+      "med-haro"
+    ],
+    "grupo": "visitas"
+  },
+  {
     "id": "per-juan-segundo",
     "nombre": "Juan II de Castilla",
     "rol": "El cerco de Palenzuela · 1451",
-    "texto": "La villa sirvió de alojamiento al rey durante la campaña de Palenzuela. Los documentos sobre el cerco también permiten escuchar a quienes tuvieron que sostener los gastos de aquellos meses.",
+    "texto": "En diciembre de 1451 el rey y el condestable Álvaro de Luna se alojaron en Santa María. Aquí se preparó la ocupación de un monasterio próximo a Palenzuela. Los testimonios del año siguiente mencionan a quienes sostuvieron el cerco.",
     "episodios": [
       "med-juan-ii"
     ],
@@ -149,6 +170,17 @@
     "nombre": "Gregorio Peces-Barba",
     "rol": "Confinamiento y regreso · 1969–1985",
     "texto": "El abogado fue confinado en Santa María por la dictadura franquista durante el estado de excepción. Regresó en 1985 acompañado por su madre. La crónica del regreso guarda detalles de aquellos días y de las personas que le abrieron su casa.",
+    "episodios": [
+      "con-destierro",
+      "con-vuelta"
+    ],
+    "grupo": "visitas"
+  },
+  {
+    "id": "per-visitas-1969",
+    "nombre": "Miguel Delibes y Joaquín Ruiz-Giménez",
+    "rol": "Visitas recordadas por los vecinos · 1969",
+    "texto": "Los vecinos los recordaban entre quienes visitaron a Gregorio Peces-Barba durante su confinamiento. La periodista Lola Galán recogió el recuerdo en 1985. Según aquel relato, la Guardia Civil anotaba las matrículas de los coches que llegaban de fuera.",
     "episodios": [
       "con-destierro",
       "con-vuelta"

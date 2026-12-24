@@ -20,7 +20,7 @@ SELECCION=[
 ]
 NOTAS=[
  'El cartulario de Luciano Serrano reproduce en 1907 un resumen de la escritura de 1269. Las puertas y calles que vemos son las de la villa actual. La localización exacta del solar sigue abierta.',
- 'La carta de 1335 recoge una petición posterior al traslado de las familias. La escena entre 01:23 y 01:31 interpreta la villa en 1507. Las fuentes avalan la presencia de la corte y el campanario anterior, pero se desconoce la forma exacta de muchas casas.',
+ 'La carta de 1335 recoge una petición posterior al traslado de las familias. La escena entre 01:23 y 01:31 interpreta la villa durante la estancia de la corte. El contrato de 1527 menciona un campanario anterior. La maqueta supone que ya existía en 1507. Desconocemos la forma exacta de muchas casas.',
  'La tradición local señala la Casa del Cordón. La documentación de la corte permite situar a Juana en la villa. Las imágenes de la parroquia son de Santa María del Campo, también cuando se menciona la ceremonia de Mahamud.',
  'Interludio de 38 segundos con música y cuatro textos en pantalla. El Censo de la Sal separa las unidades vecinales de las personas. La columna de ganado menor incluye 3.600 cabezas sin precisar su especie. En Floridablanca se leen el total de habitantes y la primera franja de edad. Madoz describe las dotaciones anuales de las dos escuelas.',
  'La Gaceta imprime «Santa María de Campos». Los nombres de las tres víctimas proceden del estudio sobre Estépar. Las fichas documentales permiten nombrarlas, pero por sí solas no acreditan la identificación de sus restos. El cambio entre 1960 y 1970 corresponde a la población de derecho. La cifra de 2026 procede del padrón municipal.'

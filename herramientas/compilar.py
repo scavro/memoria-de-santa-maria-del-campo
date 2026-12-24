@@ -36,7 +36,7 @@ def objeto_unico(pares):
 
 def leer(raiz, nombre):
     ruta = raiz / "datos" / f"{nombre}.json"
-    if nombre == "personas" and not ruta.exists():
+    if nombre in {"personas", "catalogo"} and not ruta.exists():
         return []
     try:
         return json.loads(ruta.read_text(encoding="utf-8"), object_pairs_hook=objeto_unico)
@@ -79,7 +79,7 @@ def url(valor, ruta):
 
 
 def datos(raiz=RAIZ):
-    ids = {"inicio", "indice", "lectura", "personas", "poblacion", "fotografias", *PERIODOS}
+    ids = {"inicio", "indice", "lectura", "personas", "catalogo", "poblacion", "fotografias", *PERIODOS}
 
     def registrar(clave, ruta):
         exigir(ID.fullmatch(clave), ruta, f"identificador inválido {clave!r}")
@@ -140,7 +140,17 @@ def datos(raiz=RAIZ):
             exigir(ref not in vistas, ruta, f"episodio repetido {ref!r}")
             vistas.add(ref)
 
-    return dict(episodios=episodios, poblacion=poblacion, fotografias=fotos, personas=personas)
+    catalogo = leer(raiz, "catalogo")
+    for i, registro in lista(catalogo, "catalogo", opcional=True):
+        ruta = f"catalogo.json[{i}]"
+        campos(registro, ruta, "id fecha titulo texto archivo signatura url tipo")
+        registrar(registro["id"], ruta)
+        exigir(registro["tipo"] in ("Lista", "Ficha"), ruta, "tipo de referencia desconocido")
+        url(registro["url"], ruta)
+        exigir(registro["url"].startswith("https://pares.cultura.gob.es/ParesBusquedas20/catalogo/"),
+               ruta, "se requiere el enlace al catálogo de PARES")
+    return dict(episodios=episodios, poblacion=poblacion, fotografias=fotos,
+                personas=personas, catalogo=catalogo)
 
 
 def javascript(archivo):
@@ -240,6 +250,8 @@ def contenido(archivo):
     indice = PERIODOS.copy()
     if archivo["personas"]:
         indice["personas"] = "Personas"
+    if archivo["catalogo"]:
+        indice["catalogo"] = "Signaturas en PARES"
     indice.update(poblacion="Población", fotografias="Créditos fotográficos")
     for clave, titulo in indice.items():
         yield f'<li>{enlace("#" + clave, titulo)}</li>'
@@ -262,6 +274,19 @@ def contenido(archivo):
             for ref in persona["episodios"]:
                 yield f'<li>{enlace("#" + ref, episodios[ref]["titulo"])}</li>'
             yield '</ul></div></article>'
+        yield fin
+
+    if archivo["catalogo"]:
+        yield '<section id="catalogo"><h2>Signaturas en PARES</h2>'
+        yield ('<p>El Portal de Archivos Españoles del Ministerio de Cultura permite localizar '
+               'estos expedientes. Aquí resumimos las descripciones indexadas de fichas y listas. '
+               'Queda pendiente la lectura de los documentos originales.</p>')
+        for registro in archivo["catalogo"]:
+            yield f'<article id="{registro["id"]}"><p class="meta">{escape(registro["fecha"])} · Catálogo</p>'
+            yield f'<h3>{escape(registro["titulo"])}</h3><p>{escape(registro["texto"])}</p>'
+            cita = enlace(registro["url"], registro["signatura"])
+            yield (f'<p class="fuentes">{escape(registro["archivo"])} · {cita} · '
+                   f'{escape(registro["tipo"])} de PARES</p></article>')
         yield fin
 
     yield """<section id="poblacion"><h2>Población</h2>

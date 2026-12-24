@@ -77,7 +77,7 @@ ROTULOS = [
  ('lectura',168.50,176.02,'2 de octubre de 1610',('El duque de Lerma compra','la jurisdicción de la villa.')),
  ('lectura',176.76,185.98,'1631   ·   Censo de la Sal',('370 vecinos, 1.299 personas.','Para repartir la sal también se contaba el ganado.')),
  ('lectura',186.78,195.58,'1787   ·   Censo de Floridablanca',('De los 1.203 habitantes,','237 aún no habían cumplido siete años.')),
- ('lectura',196.35,205.65,'1846   ·   Diccionario de Madoz',('Dos escuelas de primeras letras.','El maestro cobraba 2.000 reales al año y la maestra, 500.')),
+ ('lectura',196.35,205.65,'1846   ·   Diccionario de Madoz',('Dos escuelas de primeras letras.','Al año se asignaban 2.000 reales al maestro y 500 a la maestra.')),
  ('pie',206.44,212.61,'Gaceta de Madrid',('Decreto de 3 de junio de 1931',)),
  ('memoria',213.36,224.36,'Estépar   ·   7 de octubre de 1936',
     ('Perfecto Francés García','Elcónides de la Torre Valdivielso','Estanislao Lara Díez')),

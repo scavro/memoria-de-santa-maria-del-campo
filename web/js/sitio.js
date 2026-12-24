@@ -1,7 +1,7 @@
 'use strict';
 const $=sel=>document.querySelector(sel);
 const todos=sel=>[...document.querySelectorAll(sel)];
-const {episodios,poblacion,personas,fotografias}=window.ARCHIVO;
+const {episodios,poblacion,personas,fotografias,catalogo=[]}=window.ARCHIVO;
 const ficha=id=>episodios.find(x=>x.id===id);
 const icon=(name,cl='')=>'<svg aria-hidden="true" class="'+cl+'"><use href="#'+name+'"/></svg>';
 const esc=s=>String(s??'').replace(/[<>"'&]/g,k=>({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','&':'&amp;'}[k]));
@@ -34,9 +34,9 @@ const capitulos=[
   'El 18 de febrero de 1269, Juan Martín entregó al cabildo de Covarrubias una viña junto al camino de Alberiza. A cambio recibió un solar. Para localizarlo bastaba con decir quién vivía enfrente. Por fin vemos a Santa María del Campo habitada y con nombre completo.',
   'En 1311 el concejo sellaba sus acuerdos con una imagen de la Virgen y el Niño. Años después llegaron vecinos de Negrillos que huían de la violencia. En 1352 el pueblo figura como behetría, una comunidad cuyos hombres podían intervenir en la elección de su señor.',
   ['med-vinedo','med-sello','med-negrillos','med-tributos','med-haro','med-juan-ii','med-hermandad']],
-  ['1507','Septiembre y octubre de 1507','Una corte de luto','cordon-fachada','Portada que la tradición asocia con la reina',
+  ['1507','Septiembre de 1507','Una corte de luto','cordon-fachada','Portada que la tradición asocia con la reina',
   'Juana de Castilla llegó con los restos de su esposo, Felipe I. Mientras el cortejo se detenía, la villa fue también lugar de gobierno. El 15 de septiembre, enviados de Toledo, Córdoba y Granada presentaron sus peticiones a Fernando el Católico.',
-  'El día 20, Cisneros escribió desde aquí al cabildo de Toledo. La ceremonia en que recibió el capelo de cardenal tuvo lugar en la vecina Mahamud. Los mayores del pueblo señalaban la Casa del Cordón como alojamiento de Juana. Ningún documento de los consultados identifica la casa.',
+  'El día 20, Cisneros escribió desde aquí al cabildo de Toledo. La ceremonia en que recibió el capelo de cardenal tuvo lugar en la vecina Mahamud. Los mayores del pueblo señalaban la Casa del Cordón como alojamiento de Juana. Los documentos de la corte consultados no identifican la casa.',
   ['mod-corte','mod-cordon','mod-cisneros','mod-sobrecarta','mod-carlos','mod-carlos1523']],
   ['1527','Del gótico al Renacimiento','La torre que cambió el horizonte','torre','La torre de la Asunción, vista desde las escaleras',
   'La iglesia ya tenía campanas cuando el concejo y los clérigos eligieron el dibujo de Diego de Siloé. Fernando Aguado, vecino de la villa, hizo una oferta más baja. El 16 de diciembre de 1527, Siloé contrató la obra en el mismo sitio que ocupaba el campanario anterior.',
@@ -48,10 +48,10 @@ const capitulos=[
   ['med-privilegios','mod-escribanos','mod-lerma','mod-escudos','mod-sal','mod-floridablanca','mod-reloj']],
   ['1846','El siglo XIX','Dos escuelas en la misma villa','plaza','La plaza y el Ayuntamiento en una fotografía actual',
   'El diccionario de Pascual Madoz describe una población de unas trescientas casas, asentadas en una loma. En 1846 sus lectores podían saber que había un hospital para enfermos pobres y dos escuelas de primeras letras.',
-  'La dotación anual era de dos mil reales para el maestro y quinientos para la maestra. Madoz contaba un centenar de niños y apenas unas pocas niñas. De ellas se había acordado Pedro Mahamud Aguado en 1763, cuando dejó dispuesto en su testamento que se premiara a las alumnas más aplicadas.',
+  'La dotación anual era de dos mil reales para el maestro y quinientos para la maestra. Madoz contaba un centenar de niños y apenas unas pocas niñas. Ya en 1763, Pedro Mahamud Aguado había dispuesto en su testamento que se premiara a las alumnas más aplicadas.',
   ['mod-testamento','con-mahamud','con-matricula','con-escuelas','con-molinos','con-escuela1934','con-premios1944']],
   ['Siglo XX','De 1920 a 1985','Lo que cuentan las ausencias','piedra','Una de las calles que suben a la iglesia',
-  'En 1931 la iglesia fue declarada monumento histórico-artístico. En la Gaceta se deslizó una letra de más en el nombre del pueblo. Cinco años después, tres hombres nacidos en la villa figuran entre las víctimas de la represión franquista en el monte de Estépar.',
+  'En 1931 la iglesia fue declarada monumento histórico-artístico. La Gaceta la incluyó bajo Burgos con el nombre de «Santa María de Campos». Cinco años después, tres hombres nacidos en la villa figuran entre las víctimas de la represión franquista en el monte de Estépar.',
   'Las fotografías aéreas muestran caminos, eras y huertas antes de la concentración parcelaria. Entre 1960 y 1970 el municipio perdió 390 habitantes. En esa misma década llegó bajo confinamiento Gregorio Peces-Barba. En 1985 regresó para visitar a quienes lo acogieron.',
   ['con-excursion','con-proteccion','con-estepar','con-parcelas','con-destierro','con-vuelta']],
   ['Hoy','Siglo XXI','El pueblo que se reúne','escuderos','La ermita de Escuderos y su entorno',
@@ -83,7 +83,7 @@ todos('[data-cap]').forEach(bt=>bt.onclick=e=>{e.preventDefault();irCap(+bt.data
 $('#retro').onclick=()=>irCap(cap-1);$('#avance').onclick=()=>irCap(cap+1);leer(0);
 function biografias(bt){
   selGrupo('#f-personas',bt);
-  poner('#biografias',personas.filter(p=>p.grupo===bt.dataset.grupo).map((p,i)=>'<details name="bio" class="bio" '+(!i?'open':'')+'><summary>'+esc(p.nombre)+'</summary><p class="rol">'+esc(p.rol)+'</p><p>'+esc(p.texto)+'</p>'+p.episodios.map(id=>'<button class="texto-link" data-ficha="'+id+'">'+esc(ficha(id).fecha)+' · Consultar ficha</button>').join('')+'</details>').join(''));
+  poner('#biografias',personas.filter(p=>(p.grupo||'villa')===bt.dataset.grupo).map((p,i)=>'<details name="bio" class="bio" '+(!i?'open':'')+'><summary>'+esc(p.nombre)+'</summary><p class="rol">'+esc(p.rol)+'</p><p>'+esc(p.texto)+'</p>'+p.episodios.map(id=>'<button class="texto-link" data-ficha="'+id+'">'+esc(ficha(id).fecha)+' · Consultar ficha</button>').join('')+'</details>').join(''));
 }
 todos('#f-personas button').forEach(b=>b.onclick=()=>biografias(b));biografias($('#f-personas button'));
 
