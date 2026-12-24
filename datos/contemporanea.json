@@ -53,7 +53,7 @@
     "id": "con-escuelas",
     "fecha": "1846",
     "anio": 1846,
-    "titulo": "La maestra recibía la cuarta parte",
+    "titulo": "Una cuarta parte para la maestra",
     "texto": "Un maestro con 2.000 reales al año y una maestra con 500. Así describe el diccionario de Pascual Madoz las dos escuelas de primeras letras de Santa María del Campo. Calcula que a la de niños acudía un centenar de alumnos. De las niñas dice que eran muy pocas, sin dar una cifra. Había además una cátedra de latinidad con unos ochenta o cien estudiantes. La desigualdad queda escrita en la misma página que las oportunidades de aprender.",
     "certeza": "documentado",
     "fuentes": [
@@ -120,6 +120,21 @@
     ]
   },
   {
+    "id": "con-escuela1934",
+    "fecha": "19 de diciembre de 1934",
+    "anio": 1934,
+    "titulo": "Un edificio para dos escuelas",
+    "texto": "El Ayuntamiento pidió ayuda al Estado para levantar un edificio que albergara dos escuelas unitarias, una de niños y otra de niñas. El arquitecto Luis Martínez Martínez firmó el proyecto. El Ministerio lo aprobó y concedió en principio 20.000 pesetas. La subvención se pagaría en dos plazos, tras las visitas de inspección. La orden deja pendiente la fecha en que pudieron abrirse esas aulas.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Gaceta de Madrid · Proyecto de escuelas de Santa María del Campo",
+        "url": "https://www.boe.es/gazeta/dias/1934/12/21/pdfs/GMD-1934-355.pdf#page=13",
+        "localizador": "21 de diciembre de 1934, n.º 355, p. 2341. Orden de 19 de diciembre, final de la columna central y comienzo de la derecha. Apartados 1.º y 2.º."
+      }
+    ]
+  },
+  {
     "id": "con-fotos",
     "fecha": "10 de mayo de 1935",
     "anio": 1935,
@@ -146,6 +161,26 @@
         "titulo": "Juan Montero Gutiérrez, Ignacio Fernández de Mata y Lourdes Herrasti Erlogorri · Exhumando la represión franquista en el Monte de Estépar",
         "url": "https://www.mpr.gob.es/servicios/publicaciones/Documents/MonteEstepar.pdf#page=426",
         "localizador": "Grupo de la saca del 7 de octubre de 1936. Fichas de las pp. 418, 426 y 442. Para Perfecto Francés García, expediente penitenciario PCB-228/43 de 1936, citado en p. 426."
+      }
+    ]
+  },
+  {
+    "id": "con-premios1944",
+    "fecha": "21 de enero de 1944",
+    "anio": 1944,
+    "titulo": "Quién administraba los premios escolares",
+    "texto": "El alcalde Francisco Martínez pidió que se reconociera el carácter benéfico y docente de la fundación que Pedro Mahamud Aguado había instituido en 1763. Hasta entonces el alcalde ejercía el patronazgo. En 1944 se incorporaron el párroco y el maestro nacional. La orden dispuso que los intereses del capital se repartieran como premios entre las alumnas más aplicadas. El boletín deja sin nombre a las posibles premiadas.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "BOE · Audiencia pública sobre dos fundaciones de Burgos",
+        "url": "https://www.boe.es/gazeta/dias/1943/11/13/pdfs/BOE-1943-317.pdf#page=29",
+        "localizador": "13 de noviembre de 1943, n.º 317, p. 10951, edicto al pie de página. La fundación de Pedro Mahamud corresponde a Santa María del Campo. La segunda es de Villorejo."
+      },
+      {
+        "titulo": "BOE · Orden sobre la fundación Atenciones de Primera Enseñanza",
+        "url": "https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&p=1944%2F02%2F03%2Fpdfs%2FBOE-1944-34.pdf#page=13",
+        "localizador": "3 de febrero de 1944, n.º 34, pp. 954–955. Orden de 21 de enero, antecedentes y apartados 1.º, 2.º y 4.º de la resolución."
       }
     ]
   },

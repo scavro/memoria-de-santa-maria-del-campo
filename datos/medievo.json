@@ -119,7 +119,7 @@
     "fecha": "1352",
     "anio": 1352,
     "titulo": "Treinta cargas de cebada y diez de trigo",
-    "texto": "El Libro Becerro de las Behetrías permite entrar en las cuentas del concejo. Santa María, en la merindad de Candemuñó, tenía por señor a Martín Gil, hijo de Juan Alfonso. Los hombres de una behetría podían intervenir en la elección de su señor. El concejo le entregaba cada año cuarenta cargas de cereal, treinta de cebada y diez de trigo. Al rey le correspondían 502 maravedíes por la martiniega y los derechos que la acompañaban, además de otros tributos. Cada divisero, uno de los señores con derechos en el lugar, recibía seis maravedíes por San Juan.",
+    "texto": "El Libro Becerro de las Behetrías distingue tres destinatarios de los pagos de Santa María, en la merindad de Candemuñó. El concejo daba a su señor, Martín Gil, treinta cargas de cebada y diez de trigo al año. Cada divisero, un noble con derechos en el lugar, recibía seis maravedíes por San Juan. Al rey se pagaban 502 maravedíes por la martiniega y los derechos que la acompañaban, además de otros tributos. En una behetría los vecinos podían intervenir en la elección del señor, a menudo entre ciertos linajes. El libro no dice cómo llegó Martín Gil a serlo.",
     "certeza": "documentado",
     "fuentes": [
       {
@@ -131,6 +131,16 @@
         "titulo": "Archivo General de Simancas, 670 años del Libro becerro de las behetrías de Castilla (2022)",
         "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/destacados/2022/670-anos-libro-becerro-behetrias.html",
         "localizador": "La pesquisa de 1351–1352, facultad de elección y copias conservadas"
+      },
+      {
+        "titulo": "Ignacio Álvarez Borge, La nobleza castellana en la Edad Media. Familia, patrimonio y poder",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/595379.pdf#page=25",
+        "localizador": "p. 25, transmisión de las divisas y límites de la elección del señor"
+      },
+      {
+        "titulo": "Ignacio Álvarez Borge, Nobleza y señoríos en la Castilla la Vieja meridional a mediados del siglo XIV",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/227747.pdf#page=27",
+        "localizador": "pp. 82–83, en particular nota 84. Martín Gil, hijo de Juan Alfonso de Alburquerque, y Santa María del Campo en el Becerro, XII-25"
       }
     ]
   },
@@ -184,7 +194,7 @@
     "fecha": "1427–1439",
     "anio": 1427,
     "titulo": "Dónde llevar un pleito",
-    "texto": "Si alguien tenía un litigio en tierras de Muñó, podía intentar que lo resolviesen los alcaldes de Santa María del Campo o los de Mahamud. Así lo contó, para quejarse, el alcalde de Muñó ante las autoridades de Burgos en 1427. La ciudad reclamaba el control sobre la justicia de la merindad. En 1439 destinó 2.500 maravedíes a enviar a Diego Gómez de Celada a Valladolid para seguir los pleitos que mantenía con Santa María, Mahamud y Presencio.",
+    "texto": "En enero de 1427 el alcalde de Muñó se quejó de que vecinos de Burgos llevaban sus pleitos a los alcaldes de Santa María del Campo o de Mahamud. A juicio del alcalde, aquellos asuntos correspondían a Muñó. La discusión costó dinero a la ciudad de Burgos. En 1439 destinó 2.500 maravedíes a enviar a Diego Gómez de Celada a Valladolid para seguir los pleitos que mantenía con Santa María, Mahamud y Presencio.",
     "certeza": "documentado",
     "fuentes": [
       {
@@ -199,7 +209,7 @@
     "fecha": "12 de mayo de 1432",
     "anio": 1432,
     "titulo": "Alonso Fernández, vecino y testigo",
-    "texto": "En la capilla de Santa Ana del monasterio de El Moral se formalizó la cesión a censo perpetuo de la aldea despoblada de Espinosa al concejo de Balbás. Entre los testigos estaba Alonso Fernández. El escribano dejó dos pistas para distinguirlo de tantos otros hombres con el mismo nombre. Era hijo de Domingo Fernández de Barrio y vecino de Santa María del Campo. Su nombre quedó así en un pergamino sobre tierras de otro pueblo.",
+    "texto": "En la capilla de Santa Ana del monasterio de El Moral se formalizó la cesión a censo perpetuo de la aldea despoblada de Espinosa y otros bienes al concejo de Balbás, hoy Los Balbases. Entre los testigos estaba Alonso Fernández. El escribano dejó dos pistas para distinguirlo de tantos otros hombres con el mismo nombre. Era hijo de Domingo Fernández de Barrio y vecino de Santa María del Campo. Su nombre quedó así en un pergamino sobre tierras de otro pueblo.",
     "certeza": "documentado",
     "fuentes": [
       {
@@ -210,13 +220,38 @@
     ]
   },
   {
-    "id": "med-juan-ii",
-    "fecha": "1451–1452",
-    "anio": 1451,
-    "titulo": "Juan II y el cerco de Palenzuela",
-    "texto": "Durante la campaña contra los hombres del almirante de Castilla en Palenzuela, Juan II se alojó en Santa María del Campo, según la reconstrucción de Valentín de la Cruz. La comitiva siguió después hacia el convento de San Francisco, junto al puente de Palenzuela. En febrero de 1452, los vecinos de Quintana del Puente declararon sobre los daños y los tributos de aquellos meses. Entre quienes acudieron al cerco se mencionan las hermandades de Balbás y del Campo. La segunda se ha identificado con la de esta villa.",
+    "id": "med-haro",
+    "fecha": "1444",
+    "anio": 1444,
+    "titulo": "El príncipe media cerca de Santa María",
+    "texto": "El conde de Haro había logrado escapar de los hombres enviados a prenderlo. Reunió a los suyos en Santa María del Campo, donde se le unieron el conde de Castañeda y Pedro Sarmiento. Según la Crónica de Juan II, entre los tres juntaron hasta mil hombres a caballo. El almirante y el conde de Benavente salieron a su encuentro con el príncipe Enrique. Esperaban su apoyo. Cerca de la villa, el príncipe medió entre los dos bandos y logró un acuerdo provisional.",
     "certeza": "documentado",
     "fuentes": [
+      {
+        "titulo": "Crónica del señor rey don Juan Segundo, edición de Valencia, Benito Monfort (1779)",
+        "url": "https://archive.org/download/crnicadelseorrey00garc/crnicadelseorrey00garc.pdf#page=504",
+        "localizador": "Año 1444, cap. III, pp. 474–475, en particular la columna derecha de la p. 474. El año figura al comienzo de la p. 473"
+      }
+    ]
+  },
+  {
+    "id": "med-juan-ii",
+    "fecha": "Diciembre de 1451 – febrero de 1452",
+    "anio": 1451,
+    "titulo": "Juan II y el cerco de Palenzuela",
+    "texto": "En diciembre de 1451, Juan II salió de Burgos para sitiar Palenzuela. El rey y el condestable Álvaro de Luna se alojaron en Santa María del Campo. Desde aquí, el condestable envió hombres a ocupar el monasterio de San Francisco, junto a Palenzuela. Días después, ambos se trasladaron allí. En febrero de 1452, los vecinos de Quintana del Puente declararon sobre la campaña. Entre los que acudieron al cerco figuran las hermandades de Balbás y «del Campo». Valentín de la Cruz identificó la segunda con la de esta villa.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Crónica de don Álvaro de Luna, edición de Josef Miguel de Flores, Madrid, segunda impresión (1784)",
+        "url": "https://archive.org/download/cronicadedalvaro00flor/cronicadedalvaro00flor.pdf#page=285",
+        "localizador": "Título XCI, pp. 238–241. Llegada y partida de Santa María en p. 239, alojamiento en San Francisco en p. 240 y cambio de año en p. 241"
+      },
+      {
+        "titulo": "Crónica del señor rey don Juan Segundo, edición de Valencia, Benito Monfort (1779)",
+        "url": "https://archive.org/download/crnicadelseorrey00garc/crnicadelseorrey00garc.pdf#page=584",
+        "localizador": "Año 1451, caps. VII y VIII, p. 554. Diciembre, salida de Burgos y monasterio de San Francisco. Este pasaje omite la escala en Santa María"
+      },
       {
         "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
         "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=11",
@@ -264,7 +299,7 @@
     "fecha": "1491 y finales del siglo XV",
     "anio": 1491,
     "titulo": "Cómo fechar una bóveda",
-    "texto": "En 1491, el obispo Luis de Acuña visitó las obras de la Asunción y concedió indulgencias para ayudar a terminarlas. Para fechar las bóvedas, la historiadora Elena Martín Martínez de Simón se fijó en los nervios curvos de piedra que enlazan unos tramos con otros. Al compararlos con otros edificios, propuso que parte de lo que se creía del siglo XVI pudo hacerse a finales del XV. La relación con el maestro Simón de Colonia sigue siendo una atribución.",
+    "texto": "En 1491, el obispo Luis de Acuña visitó las obras de la Asunción y concedió indulgencias para ayudar a terminarlas. Para fechar las bóvedas, la historiadora Elena Martín Martínez de Simón estudió los combados, nervios curvos que dibujan figuras en la piedra. Comparó una de las bóvedas con la del crucero de la catedral de Palencia, de 1497. Las atribuye a Simón de Colonia y propone que se hicieron a finales del siglo XV o a comienzos del XVI. Falta un documento que confirme la autoría.",
     "certeza": "interpretación",
     "fuentes": [
       {
@@ -279,7 +314,7 @@
     "fecha": "Junio y julio de 1495",
     "anio": 1495,
     "titulo": "Desde Sevilla hasta la junta de Santa María",
-    "texto": "El 1 de junio, el cabildo de Sevilla mandó pagar 15.000 maravedíes a su procurador Francisco Pinelo. Habían calculado cincuenta días para su misión en la Junta de la Hermandad de Santa María del Campo. El 15 de julio se expidió en la villa una orden de cobro para los concejos de la provincia sevillana. Las cuentas conservadas en Sevilla recuerdan también el dinero acordado para reclutar peones. La Corona también aprovechó la reunión para acordar cómo recaudar impuestos. Era la Junta de la Hermandad, una institución distinta de las juntas de las behetrías.",
+    "texto": "El 1 de junio de 1495, el cabildo de Sevilla mandó pagar 15.000 maravedíes a Francisco Pinelo. Calculaba que su procurador necesitaría cincuenta días para acudir a la Junta de la Hermandad en Santa María del Campo. El 15 de julio se expidió en la villa una orden de cobro que fijaba tres plazos de entrega. Las cuentas sevillanas recogen además la contribución acordada para reclutar peones. Esta reunión de la Hermandad era distinta de las juntas de las behetrías.",
     "certeza": "documentado",
     "fuentes": [
       {
@@ -290,7 +325,7 @@
       {
         "titulo": "Deborah Kirschberg Schenck, Archivo Municipal de Sevilla, Catálogo de los Papeles del Mayordomazgo del siglo XV, VII (2014)",
         "url": "https://icas.sevilla.org/ficheros/ams_15_catalogo_siglo_15_07_compressed.pdf#page=133",
-        "localizador": "n.º 8149, pp. 131–132. Orden de 15 de julio de 1495. Véanse también los números 8168 y 8271"
+        "localizador": "N.º 8149, pp. 131–132, orden de 15 de julio de 1495. N.º 8168, pp. 135–136, repartimiento de peones. N.º 8271, p. 158, devolución de parte de un préstamo en 1496"
       },
       {
         "titulo": "José Manuel Triano Milán, ¿Un nuevo sistema de fiscalidad extraordinaria? La Santa Hermandad de los Reyes Católicos (2018)",

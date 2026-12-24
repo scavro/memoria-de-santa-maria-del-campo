@@ -126,7 +126,7 @@ window.ARCHIVO = {
       "fecha": "1352",
       "anio": 1352,
       "titulo": "Treinta cargas de cebada y diez de trigo",
-      "texto": "El Libro Becerro de las Behetrías permite entrar en las cuentas del concejo. Santa María, en la merindad de Candemuñó, tenía por señor a Martín Gil, hijo de Juan Alfonso. Los hombres de una behetría podían intervenir en la elección de su señor. El concejo le entregaba cada año cuarenta cargas de cereal, treinta de cebada y diez de trigo. Al rey le correspondían 502 maravedíes por la martiniega y los derechos que la acompañaban, además de otros tributos. Cada divisero, uno de los señores con derechos en el lugar, recibía seis maravedíes por San Juan.",
+      "texto": "El Libro Becerro de las Behetrías distingue tres destinatarios de los pagos de Santa María, en la merindad de Candemuñó. El concejo daba a su señor, Martín Gil, treinta cargas de cebada y diez de trigo al año. Cada divisero, un noble con derechos en el lugar, recibía seis maravedíes por San Juan. Al rey se pagaban 502 maravedíes por la martiniega y los derechos que la acompañaban, además de otros tributos. En una behetría los vecinos podían intervenir en la elección del señor, a menudo entre ciertos linajes. El libro no dice cómo llegó Martín Gil a serlo.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -138,6 +138,16 @@ window.ARCHIVO = {
           "titulo": "Archivo General de Simancas, 670 años del Libro becerro de las behetrías de Castilla (2022)",
           "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/destacados/2022/670-anos-libro-becerro-behetrias.html",
           "localizador": "La pesquisa de 1351–1352, facultad de elección y copias conservadas"
+        },
+        {
+          "titulo": "Ignacio Álvarez Borge, La nobleza castellana en la Edad Media. Familia, patrimonio y poder",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/595379.pdf#page=25",
+          "localizador": "p. 25, transmisión de las divisas y límites de la elección del señor"
+        },
+        {
+          "titulo": "Ignacio Álvarez Borge, Nobleza y señoríos en la Castilla la Vieja meridional a mediados del siglo XIV",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/227747.pdf#page=27",
+          "localizador": "pp. 82–83, en particular nota 84. Martín Gil, hijo de Juan Alfonso de Alburquerque, y Santa María del Campo en el Becerro, XII-25"
         }
       ],
       "periodo": "medievo"
@@ -194,7 +204,7 @@ window.ARCHIVO = {
       "fecha": "1427–1439",
       "anio": 1427,
       "titulo": "Dónde llevar un pleito",
-      "texto": "Si alguien tenía un litigio en tierras de Muñó, podía intentar que lo resolviesen los alcaldes de Santa María del Campo o los de Mahamud. Así lo contó, para quejarse, el alcalde de Muñó ante las autoridades de Burgos en 1427. La ciudad reclamaba el control sobre la justicia de la merindad. En 1439 destinó 2.500 maravedíes a enviar a Diego Gómez de Celada a Valladolid para seguir los pleitos que mantenía con Santa María, Mahamud y Presencio.",
+      "texto": "En enero de 1427 el alcalde de Muñó se quejó de que vecinos de Burgos llevaban sus pleitos a los alcaldes de Santa María del Campo o de Mahamud. A juicio del alcalde, aquellos asuntos correspondían a Muñó. La discusión costó dinero a la ciudad de Burgos. En 1439 destinó 2.500 maravedíes a enviar a Diego Gómez de Celada a Valladolid para seguir los pleitos que mantenía con Santa María, Mahamud y Presencio.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -210,7 +220,7 @@ window.ARCHIVO = {
       "fecha": "12 de mayo de 1432",
       "anio": 1432,
       "titulo": "Alonso Fernández, vecino y testigo",
-      "texto": "En la capilla de Santa Ana del monasterio de El Moral se formalizó la cesión a censo perpetuo de la aldea despoblada de Espinosa al concejo de Balbás. Entre los testigos estaba Alonso Fernández. El escribano dejó dos pistas para distinguirlo de tantos otros hombres con el mismo nombre. Era hijo de Domingo Fernández de Barrio y vecino de Santa María del Campo. Su nombre quedó así en un pergamino sobre tierras de otro pueblo.",
+      "texto": "En la capilla de Santa Ana del monasterio de El Moral se formalizó la cesión a censo perpetuo de la aldea despoblada de Espinosa y otros bienes al concejo de Balbás, hoy Los Balbases. Entre los testigos estaba Alonso Fernández. El escribano dejó dos pistas para distinguirlo de tantos otros hombres con el mismo nombre. Era hijo de Domingo Fernández de Barrio y vecino de Santa María del Campo. Su nombre quedó así en un pergamino sobre tierras de otro pueblo.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -222,13 +232,39 @@ window.ARCHIVO = {
       "periodo": "medievo"
     },
     {
-      "id": "med-juan-ii",
-      "fecha": "1451–1452",
-      "anio": 1451,
-      "titulo": "Juan II y el cerco de Palenzuela",
-      "texto": "Durante la campaña contra los hombres del almirante de Castilla en Palenzuela, Juan II se alojó en Santa María del Campo, según la reconstrucción de Valentín de la Cruz. La comitiva siguió después hacia el convento de San Francisco, junto al puente de Palenzuela. En febrero de 1452, los vecinos de Quintana del Puente declararon sobre los daños y los tributos de aquellos meses. Entre quienes acudieron al cerco se mencionan las hermandades de Balbás y del Campo. La segunda se ha identificado con la de esta villa.",
+      "id": "med-haro",
+      "fecha": "1444",
+      "anio": 1444,
+      "titulo": "El príncipe media cerca de Santa María",
+      "texto": "El conde de Haro había logrado escapar de los hombres enviados a prenderlo. Reunió a los suyos en Santa María del Campo, donde se le unieron el conde de Castañeda y Pedro Sarmiento. Según la Crónica de Juan II, entre los tres juntaron hasta mil hombres a caballo. El almirante y el conde de Benavente salieron a su encuentro con el príncipe Enrique. Esperaban su apoyo. Cerca de la villa, el príncipe medió entre los dos bandos y logró un acuerdo provisional.",
       "certeza": "documentado",
       "fuentes": [
+        {
+          "titulo": "Crónica del señor rey don Juan Segundo, edición de Valencia, Benito Monfort (1779)",
+          "url": "https://archive.org/download/crnicadelseorrey00garc/crnicadelseorrey00garc.pdf#page=504",
+          "localizador": "Año 1444, cap. III, pp. 474–475, en particular la columna derecha de la p. 474. El año figura al comienzo de la p. 473"
+        }
+      ],
+      "periodo": "medievo"
+    },
+    {
+      "id": "med-juan-ii",
+      "fecha": "Diciembre de 1451 – febrero de 1452",
+      "anio": 1451,
+      "titulo": "Juan II y el cerco de Palenzuela",
+      "texto": "En diciembre de 1451, Juan II salió de Burgos para sitiar Palenzuela. El rey y el condestable Álvaro de Luna se alojaron en Santa María del Campo. Desde aquí, el condestable envió hombres a ocupar el monasterio de San Francisco, junto a Palenzuela. Días después, ambos se trasladaron allí. En febrero de 1452, los vecinos de Quintana del Puente declararon sobre la campaña. Entre los que acudieron al cerco figuran las hermandades de Balbás y «del Campo». Valentín de la Cruz identificó la segunda con la de esta villa.",
+      "certeza": "documentado",
+      "fuentes": [
+        {
+          "titulo": "Crónica de don Álvaro de Luna, edición de Josef Miguel de Flores, Madrid, segunda impresión (1784)",
+          "url": "https://archive.org/download/cronicadedalvaro00flor/cronicadedalvaro00flor.pdf#page=285",
+          "localizador": "Título XCI, pp. 238–241. Llegada y partida de Santa María en p. 239, alojamiento en San Francisco en p. 240 y cambio de año en p. 241"
+        },
+        {
+          "titulo": "Crónica del señor rey don Juan Segundo, edición de Valencia, Benito Monfort (1779)",
+          "url": "https://archive.org/download/crnicadelseorrey00garc/crnicadelseorrey00garc.pdf#page=584",
+          "localizador": "Año 1451, caps. VII y VIII, p. 554. Diciembre, salida de Burgos y monasterio de San Francisco. Este pasaje omite la escala en Santa María"
+        },
         {
           "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
           "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=11",
@@ -279,7 +315,7 @@ window.ARCHIVO = {
       "fecha": "1491 y finales del siglo XV",
       "anio": 1491,
       "titulo": "Cómo fechar una bóveda",
-      "texto": "En 1491, el obispo Luis de Acuña visitó las obras de la Asunción y concedió indulgencias para ayudar a terminarlas. Para fechar las bóvedas, la historiadora Elena Martín Martínez de Simón se fijó en los nervios curvos de piedra que enlazan unos tramos con otros. Al compararlos con otros edificios, propuso que parte de lo que se creía del siglo XVI pudo hacerse a finales del XV. La relación con el maestro Simón de Colonia sigue siendo una atribución.",
+      "texto": "En 1491, el obispo Luis de Acuña visitó las obras de la Asunción y concedió indulgencias para ayudar a terminarlas. Para fechar las bóvedas, la historiadora Elena Martín Martínez de Simón estudió los combados, nervios curvos que dibujan figuras en la piedra. Comparó una de las bóvedas con la del crucero de la catedral de Palencia, de 1497. Las atribuye a Simón de Colonia y propone que se hicieron a finales del siglo XV o a comienzos del XVI. Falta un documento que confirme la autoría.",
       "certeza": "interpretación",
       "fuentes": [
         {
@@ -295,7 +331,7 @@ window.ARCHIVO = {
       "fecha": "Junio y julio de 1495",
       "anio": 1495,
       "titulo": "Desde Sevilla hasta la junta de Santa María",
-      "texto": "El 1 de junio, el cabildo de Sevilla mandó pagar 15.000 maravedíes a su procurador Francisco Pinelo. Habían calculado cincuenta días para su misión en la Junta de la Hermandad de Santa María del Campo. El 15 de julio se expidió en la villa una orden de cobro para los concejos de la provincia sevillana. Las cuentas conservadas en Sevilla recuerdan también el dinero acordado para reclutar peones. La Corona también aprovechó la reunión para acordar cómo recaudar impuestos. Era la Junta de la Hermandad, una institución distinta de las juntas de las behetrías.",
+      "texto": "El 1 de junio de 1495, el cabildo de Sevilla mandó pagar 15.000 maravedíes a Francisco Pinelo. Calculaba que su procurador necesitaría cincuenta días para acudir a la Junta de la Hermandad en Santa María del Campo. El 15 de julio se expidió en la villa una orden de cobro que fijaba tres plazos de entrega. Las cuentas sevillanas recogen además la contribución acordada para reclutar peones. Esta reunión de la Hermandad era distinta de las juntas de las behetrías.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -306,7 +342,7 @@ window.ARCHIVO = {
         {
           "titulo": "Deborah Kirschberg Schenck, Archivo Municipal de Sevilla, Catálogo de los Papeles del Mayordomazgo del siglo XV, VII (2014)",
           "url": "https://icas.sevilla.org/ficheros/ams_15_catalogo_siglo_15_07_compressed.pdf#page=133",
-          "localizador": "n.º 8149, pp. 131–132. Orden de 15 de julio de 1495. Véanse también los números 8168 y 8271"
+          "localizador": "N.º 8149, pp. 131–132, orden de 15 de julio de 1495. N.º 8168, pp. 135–136, repartimiento de peones. N.º 8271, p. 158, devolución de parte de un préstamo en 1496"
         },
         {
           "titulo": "José Manuel Triano Milán, ¿Un nuevo sistema de fiscalidad extraordinaria? La Santa Hermandad de los Reyes Católicos (2018)",
@@ -589,7 +625,7 @@ window.ARCHIVO = {
       "fecha": "Hacia 1544",
       "anio": 1544,
       "titulo": "Quién podía dar fe en la villa",
-      "texto": "Cada año el gobierno de Santa María elegía a dos o más escribanos para autorizar los documentos públicos. La villa defendió ese derecho, que atribuía a un privilegio de Enrique II, cuando la Corona intentó vender cuatro plazas. El litigio terminó con una ejecutoria favorable al concejo. Sabemos de aquella disputa por las averiguaciones que se hicieron décadas después, cuando hubo que poner precio a los derechos de la villa.",
+      "texto": "Cada año el gobierno de Santa María elegía a dos o más escribanos para autorizar los documentos públicos. La villa defendió ese derecho, que atribuía a un privilegio de Enrique II, frente a los nuevos escribanos de la Corona. El litigio terminó con una ejecutoria favorable al concejo. A partir de averiguaciones posteriores, el historiador Alberto Marcos Martín sitúa hacia 1544 la venta de cuatro escribanías, al parecer a cien ducados cada una.",
       "certeza": "documentado",
       "fuentes": [
         {
@@ -765,6 +801,22 @@ window.ARCHIVO = {
       "periodo": "moderna"
     },
     {
+      "id": "mod-testamento",
+      "fecha": "26 de diciembre de 1763",
+      "anio": 1763,
+      "titulo": "Un legado para las niñas de la escuela",
+      "texto": "Pedro Mahamud Aguado quiso que se premiara a las niñas más aplicadas de la escuela de Santa María del Campo. Para ello instituyó una fundación en su testamento ante Francisco de Paula Santos, escribano de la villa. Conocemos la voluntad del fundador por una orden de 1944 que resume el testamento. Queda por localizar la escritura original y averiguar cuándo se entregaron los primeros premios.",
+      "certeza": "documentado",
+      "fuentes": [
+        {
+          "titulo": "BOE · Antecedentes de la fundación de Pedro Mahamud Aguado",
+          "url": "https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&p=1944%2F02%2F03%2Fpdfs%2FBOE-1944-34.pdf#page=13",
+          "localizador": "3 de febrero de 1944, n.º 34, pp. 954–955. Orden de 21 de enero, p. 955, primera columna, segundo resultando. Referencia retrospectiva al testamento de 1763."
+        }
+      ],
+      "periodo": "moderna"
+    },
+    {
       "id": "mod-esquilones",
       "fecha": "1769",
       "anio": 1769,
@@ -894,7 +946,7 @@ window.ARCHIVO = {
       "id": "con-escuelas",
       "fecha": "1846",
       "anio": 1846,
-      "titulo": "La maestra recibía la cuarta parte",
+      "titulo": "Una cuarta parte para la maestra",
       "texto": "Un maestro con 2.000 reales al año y una maestra con 500. Así describe el diccionario de Pascual Madoz las dos escuelas de primeras letras de Santa María del Campo. Calcula que a la de niños acudía un centenar de alumnos. De las niñas dice que eran muy pocas, sin dar una cifra. Había además una cátedra de latinidad con unos ochenta o cien estudiantes. La desigualdad queda escrita en la misma página que las oportunidades de aprender.",
       "certeza": "documentado",
       "fuentes": [
@@ -965,6 +1017,22 @@ window.ARCHIVO = {
       "periodo": "contemporanea"
     },
     {
+      "id": "con-escuela1934",
+      "fecha": "19 de diciembre de 1934",
+      "anio": 1934,
+      "titulo": "Un edificio para dos escuelas",
+      "texto": "El Ayuntamiento pidió ayuda al Estado para levantar un edificio que albergara dos escuelas unitarias, una de niños y otra de niñas. El arquitecto Luis Martínez Martínez firmó el proyecto. El Ministerio lo aprobó y concedió en principio 20.000 pesetas. La subvención se pagaría en dos plazos, tras las visitas de inspección. La orden deja pendiente la fecha en que pudieron abrirse esas aulas.",
+      "certeza": "documentado",
+      "fuentes": [
+        {
+          "titulo": "Gaceta de Madrid · Proyecto de escuelas de Santa María del Campo",
+          "url": "https://www.boe.es/gazeta/dias/1934/12/21/pdfs/GMD-1934-355.pdf#page=13",
+          "localizador": "21 de diciembre de 1934, n.º 355, p. 2341. Orden de 19 de diciembre, final de la columna central y comienzo de la derecha. Apartados 1.º y 2.º."
+        }
+      ],
+      "periodo": "contemporanea"
+    },
+    {
       "id": "con-fotos",
       "fecha": "10 de mayo de 1935",
       "anio": 1935,
@@ -992,6 +1060,27 @@ window.ARCHIVO = {
           "titulo": "Juan Montero Gutiérrez, Ignacio Fernández de Mata y Lourdes Herrasti Erlogorri · Exhumando la represión franquista en el Monte de Estépar",
           "url": "https://www.mpr.gob.es/servicios/publicaciones/Documents/MonteEstepar.pdf#page=426",
           "localizador": "Grupo de la saca del 7 de octubre de 1936. Fichas de las pp. 418, 426 y 442. Para Perfecto Francés García, expediente penitenciario PCB-228/43 de 1936, citado en p. 426."
+        }
+      ],
+      "periodo": "contemporanea"
+    },
+    {
+      "id": "con-premios1944",
+      "fecha": "21 de enero de 1944",
+      "anio": 1944,
+      "titulo": "Quién administraba los premios escolares",
+      "texto": "El alcalde Francisco Martínez pidió que se reconociera el carácter benéfico y docente de la fundación que Pedro Mahamud Aguado había instituido en 1763. Hasta entonces el alcalde ejercía el patronazgo. En 1944 se incorporaron el párroco y el maestro nacional. La orden dispuso que los intereses del capital se repartieran como premios entre las alumnas más aplicadas. El boletín deja sin nombre a las posibles premiadas.",
+      "certeza": "documentado",
+      "fuentes": [
+        {
+          "titulo": "BOE · Audiencia pública sobre dos fundaciones de Burgos",
+          "url": "https://www.boe.es/gazeta/dias/1943/11/13/pdfs/BOE-1943-317.pdf#page=29",
+          "localizador": "13 de noviembre de 1943, n.º 317, p. 10951, edicto al pie de página. La fundación de Pedro Mahamud corresponde a Santa María del Campo. La segunda es de Villorejo."
+        },
+        {
+          "titulo": "BOE · Orden sobre la fundación Atenciones de Primera Enseñanza",
+          "url": "https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&p=1944%2F02%2F03%2Fpdfs%2FBOE-1944-34.pdf#page=13",
+          "localizador": "3 de febrero de 1944, n.º 34, pp. 954–955. Orden de 21 de enero, antecedentes y apartados 1.º, 2.º y 4.º de la resolución."
         }
       ],
       "periodo": "contemporanea"

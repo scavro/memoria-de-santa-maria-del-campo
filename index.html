@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memoria de Santa María del Campo · Burgos</title>
+<meta name="description" content="Historia de Santa María del Campo, Burgos, desde sus primeros documentos. Explora la villa de 1507 en 3D, los archivos, sus gentes y el documental.">
+<meta name="theme-color" content="#122329">
+<link rel="icon" href="web/insignia.svg" type="image/svg+xml">
+<link rel="canonical" href="https://scavro.github.io/memoria-de-santa-maria-del-campo/">
+<meta property="og:title" content="Memoria de Santa María del Campo">
+<meta property="og:description" content="Los documentos, las personas y los lugares que cuentan la historia de una villa de Burgos.">
+<meta property="og:image" content="https://scavro.github.io/memoria-de-santa-maria-del-campo/web/imagenes/portada.webp">
+<meta property="og:locale" content="es_ES">
+<link rel="preload" href="web/imagenes/portada.webp" as="image">
+<link rel="stylesheet" href="web/css/estilo.css">
+<script defer src="web/js/datos.js"></script>
+<script defer src="web/js/subtitulos.js"></script>
+<script defer src="web/js/sitio.js"></script>
+<script defer src="web/js/consulta.js"></script>
+<script defer src="web/mapas/base.js"></script>
+<script defer src="web/js/villa.js"></script>
+<script defer src="web/js/paseo.js"></script>
+</head>
+<body>
+<a class="saltar" href="#historia">Saltar a la historia</a>
+<svg aria-hidden="true" class="simbolos" xmlns="http://www.w3.org/2000/svg">
+<symbol id="lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="cubito" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+<symbol id="flecha" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="cerrar" viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></symbol>
+<symbol id="libro" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="abajo" viewBox="0 0 24 24"><path d="M4 8l8 8 8-8"/></symbol>
+<symbol id="ojo" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="ampliar" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="reinicio" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1 6"/></symbol>
+</svg>
+<header id="inicio" class="hero">
+  <div class="barra margen">
+    <a class="marca" href="#inicio"><img alt="" src="web/insignia.svg" width="46" height="56"><span>Memoria <i>de la</i> villa</span></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#historia">Historia</a><a href="#villa">Villa en 3D</a><a href="#personas">Personajes</a><a href="#territorio">Territorio</a><a href="#documental">Documental</a><a href="#archivo">Archivo</a>
+    </nav>
+    <div class="utilidades">
+      <button class="buscar" data-buscar aria-label="Buscar en el archivo"><svg><use href="#lupa"/></svg><span>Buscar</span></button>
+      <button id="hamb" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="margen centro">
+    <div class="portada-texto">
+      <p class="etiqueta lugar"><span></span>Burgos <b>✦</b> Castilla y León</p>
+      <h1><span class="sr">Memoria de </span>Santa María<br><em>del Campo</em></h1>
+      <p class="bajada">La historia de una villa castellana a través de sus documentos, sus calles y su gente.</p>
+      <div class="acciones">
+        <a class="boton oro" href="#villa"><svg><use href="#cubito"/></svg>Explorar la villa en 3D</a>
+        <a class="ver" href="#documental"><span class="reproduce"><svg><use href="#play"/></svg></span>Ver documental<span class="duracion">04:32</span></a>
+      </div>
+    </div>
+    <button class="pie-portada" data-imagen="portada" aria-label="Ampliar la ilustración y consultar su procedencia"><svg><use href="#info"/></svg>Ilustración de la villa actual</button>
+  </div>
+  <nav class="hitos margen" aria-label="Saltar a una época de la historia">
+    <a href="#historia" data-cap="0"><span>Orígenes</span><small>Primeras huellas</small></a>
+    <a href="#historia" data-cap="1"><span>1269</span><small>La vida medieval</small></a>
+    <a href="#historia" data-cap="2"><span>1507</span><small>La corte de Juana</small></a>
+    <a href="#historia" data-cap="3"><span>1527</span><small>La gran torre</small></a>
+    <a href="#historia" data-cap="4"><span>1610</span><small>Tierras y oficios</small></a>
+    <a href="#historia" data-cap="5"><span>1846</span><small>Escuelas y molinos</small></a>
+    <a href="#historia" data-cap="6"><span>Siglo XX</span><small>Memoria reciente</small></a>
+    <a href="#historia" data-cap="7"><span>Hoy</span><small>La villa viva</small></a>
+  </nav>
+</header>
+<noscript><p class="margen"><a href="archivo/index.html">Leer la historia completa con sus fuentes, sin JavaScript</a> · <a href="web/media/villa.mp4">Ver el documental</a></p></noscript>
+<main>
+<section id="historia" class="margen seccion" aria-labelledby="tit-historia">
+  <div class="cabecera"><div><p class="etiqueta"><span></span>Ocho capítulos</p><h2 id="tit-historia">La historia de la villa</h2></div>
+    <a class="texto-link" href="archivo/index.html"><svg><use href="#libro"/></svg>Edición de lectura</a>
+  </div>
+  <div class="epocas" id="epocas" aria-label="Elegir un capítulo" role="group"></div>
+  <article class="doble" id="relato"></article>
+  <div class="pasos"><button id="retro"><svg class="rev"><use href="#flecha"/></svg>Anterior</button><span id="cuenta" role="status"></span><button id="avance">Siguiente<svg><use href="#flecha"/></svg></button></div>
+</section>
+<section class="noche" id="villa" aria-labelledby="tit-villa"><div class="margen seccion">
+  <div class="cabecera"><div><p class="etiqueta"><span></span>Reconstrucción interpretativa</p><h2 id="tit-villa">Un paseo por 1507</h2></div>
+    <button class="texto-link" id="metodo"><svg><use href="#info"/></svg>Cómo se hizo</button>
+  </div>
+  <p class="intro">Cuando llegó la corte de Juana, la torre que hoy se ve desde los campos todavía no existía. Recorre las tres puertas de la cerca y sube hasta la iglesia.</p>
+  <div id="visita" class="visita">
+    <div class="modelo" id="modelo">
+      <img class="alternativa" src="web/mapas/general.jpg" alt="Vista general de la maqueta de la villa amurallada" loading="lazy" width="1920" height="1080">
+      <canvas id="lienzo" aria-label="Villa en tres dimensiones. Usa las flechas para girar y las teclas más y menos para acercar o alejar." tabindex="0"></canvas>
+      <div class="marcas" id="marcas"></div>
+      <div class="rumbo" aria-hidden="true"><span>N</span><i></i></div>
+      <div class="mandos">
+        <button data-orden="ampliar" title="Ampliar la vista" aria-label="Ampliar la vista" aria-pressed="false"><svg><use href="#ampliar"/></svg></button>
+        <button data-orden="cerca" title="Acercar" aria-label="Acercar">+</button>
+        <button data-orden="lejos" title="Alejar" aria-label="Alejar">−</button>
+        <button data-orden="giro-izq" title="Girar a la izquierda" aria-label="Girar a la izquierda">↶</button>
+        <button data-orden="giro-der" title="Girar a la derecha" aria-label="Girar a la derecha">↷</button>
+        <button data-orden="volver" title="Restablecer vista" aria-label="Restablecer vista"><svg><use href="#reinicio"/></svg></button>
+      </div>
+      <div id="estado3d" class="estado" role="status">Preparando la vista…</div>
+      <p class="atribucion"><a href="https://www.openstreetmap.org/copyright/es" target="_blank" rel="noopener">© OpenStreetMap</a> · <a href="web/mapas/procedencia.json">MDT05 IGN, CC BY 4.0 scne.es</a></p>
+    </div>
+    <div class="selector-lugar" role="group" aria-label="Lugares de la maqueta" id="lugares"></div>
+    <div class="detalle-lugar" id="detalle-lugar"></div>
+  </div>
+</div></section>
+<section id="personas" class="seccion margen" aria-labelledby="tit-personas">
+  <div class="cabecera"><div><p class="etiqueta"><span></span>Vidas en los documentos</p><h2 id="tit-personas">Nombres propios</h2></div></div>
+  <div class="doble personas">
+    <figure class="foto-personas"><button data-imagen="calle" aria-label="Ampliar la fotografía de una calle de la villa"><img loading="lazy" src="web/imagenes/calle.webp" width="900" height="900" alt="Calle de Santa María del Campo entre fachadas de ladrillo"></button><figcaption>Una calle de la villa · <button data-imagen="calle">Ver fotografía y autor</button></figcaption></figure>
+    <div><div class="filtros" id="f-personas" role="group" aria-label="Vínculo con la villa"><button data-grupo="villa" aria-pressed="true">Vecindad y raíces</button><button data-grupo="visitas" aria-pressed="false">Quienes pasaron</button><button data-grupo="arte" aria-pressed="false">Arte y oficios</button></div>
+    <div id="biografias"></div></div>
+  </div>
+</section>
+<section id="territorio" class="tierra" aria-labelledby="tit-territorio"><div class="margen seccion">
+  <div class="cabecera"><div><p class="etiqueta"><span></span>Geografía y población</p><h2 id="tit-territorio">El pueblo desde el aire</h2></div>
+  <div class="filtros" id="capas" role="group" aria-label="Imagen histórica"><button data-capa="1956" aria-pressed="true">Vuelo de 1956–57</button><button data-capa="minuta" aria-pressed="false">Minuta del IGN</button></div></div>
+  <p class="intro">Desliza la línea para comparar el mismo lugar en dos momentos. Fíjate en las huertas, en las calles que llegan a la plaza y en las construcciones al otro lado de la antigua cerca.</p>
+  <div id="comparar">
+    <img alt="Ortofoto reciente de Santa María del Campo" width="2400" height="1600" loading="lazy" src="web/mapas/pnoa.jpg">
+    <img id="antigua" alt="Vista aérea del vuelo americano, serie B" width="2400" height="1600" loading="lazy" src="web/mapas/1956.jpg">
+    <span id="antes">1956–1957</span><span>PNOA reciente</span>
+    <div class="corte"><i>‹&nbsp; ›</i></div>
+    <input id="posicion" type="range" min="0" max="100" step="1" value="50" aria-label="Porcentaje de imagen histórica visible">
+  </div>
+  <div class="pie-mapa"><span>Norte arriba · <a href="web/mapas/procedencia.json">IGN, CC BY 4.0 scne.es</a></span><button data-mapa="1956">Abrir vista histórica</button><button data-mapa="pnoa">Abrir vista reciente</button></div>
+  <div class="poblacion">
+    <div><h3>¿Cuántos vivían aquí?</h3><p>En 1960 el censo registró 1.290 habitantes. Diez años después eran 900. Las cifras muestran cuánto cambió el municipio, aunque no explican por sí solas por qué se marcharon tantos vecinos.</p>
+      <p>El censo y el padrón son recuentos distintos. En 2021 incluso difieren en una persona.</p>
+      <a class="texto-link" href="archivo/index.html#poblacion">Ver todas las cifras y fuentes <svg><use href="#flecha"/></svg></a>
+    </div>
+    <div class="grafica"><div class="filtros" id="series" role="group" aria-label="Serie demográfica"><button data-serie="censo" aria-pressed="true">Censo</button><button data-serie="padron" aria-pressed="false">Padrón</button></div>
+    <output id="lectura" for="dato"></output><div id="grafico"></div><input id="dato" type="range" min="0" max="16" value="16" aria-label="Año del recuento"><p id="nota-serie"></p></div>
+  </div>
+</div></section>
+<section class="noche" id="documental" aria-labelledby="tit-doc"><div class="seccion margen">
+  <div class="cabecera"><div><p class="etiqueta"><span></span>Documental · 4 min 32 s</p><h2 id="tit-doc">Memoria de Santa María del Campo</h2></div></div>
+  <div class="cine">
+    <video id="pelicula" preload="none" playsinline controls width="1920" height="1080" poster="web/media/portada-video.webp" src="web/media/villa.mp4" aria-label="Documental en castellano sobre Santa María del Campo">
+      <track kind="captions" label="Castellano" srclang="es" src="web/media/villa.vtt">
+    </video>
+    <div><h3>Capítulos</h3><ol id="escenas"></ol><p id="fallovideo" role="status"></p></div>
+  </div>
+  <div class="info-cine"><a href="web/media/villa.mp4" download>Descargar película</a><button id="transcripcion">Leer transcripción</button><a href="web/media/villa.vtt" download>Subtítulos</a></div>
+</div></section>
+<section id="archivo" class="margen seccion" aria-labelledby="tit-archivo">
+  <div class="cabecera"><div><p class="etiqueta"><span></span>Documentos y fotografías</p><h2 id="tit-archivo">El archivo abierto</h2></div><button data-buscar class="boton tinta"><svg><use href="#lupa"/></svg>Buscar en el archivo</button></div>
+  <p class="intro">Abre las páginas impresas, sigue una signatura hasta su catálogo o consulta la historia completa con sus referencias. Las fichas distinguen entre hechos documentados, interpretaciones y tradición oral.</p>
+  <div class="galeria" id="galeria"></div>
+  <div class="enlaces"><a href="archivo/index.html">Historia completa para leer o imprimir <svg><use href="#flecha"/></svg></a><button id="album">Todas las fotografías <svg><use href="#flecha"/></svg></button><button id="fuentes">Archivos consultados y límites <svg><use href="#flecha"/></svg></button><button id="creditos">Créditos y licencias <svg><use href="#flecha"/></svg></button></div>
+</section>
+</main>
+<footer><div class="margen"><a class="marca" href="#inicio"><img alt="" width="42" height="52" src="web/insignia.svg"><span>Memoria <i>de la</i> villa</span></a><p>Santa María del Campo · Burgos<br>Proyecto independiente de historia local</p><a href="https://www.santamariadelcampo.es/inicio">Ayuntamiento</a><a href="https://github.com/scavro/memoria-de-santa-maria-del-campo">GitHub</a><a href="#inicio">Volver arriba ↑</a></div></footer>
+<dialog id="visor" aria-labelledby="tit-visor"><div class="ventana"><div class="ventana-top"><button id="volver" hidden>← Volver</button><h2 id="tit-visor" tabindex="-1"></h2><button id="salir" aria-label="Cerrar"><svg><use href="#cerrar"/></svg></button></div><div id="contenido"></div></div></dialog>
+</body></html>

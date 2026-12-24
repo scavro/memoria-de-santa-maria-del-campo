@@ -199,7 +199,7 @@
     "fecha": "Hacia 1544",
     "anio": 1544,
     "titulo": "Quién podía dar fe en la villa",
-    "texto": "Cada año el gobierno de Santa María elegía a dos o más escribanos para autorizar los documentos públicos. La villa defendió ese derecho, que atribuía a un privilegio de Enrique II, cuando la Corona intentó vender cuatro plazas. El litigio terminó con una ejecutoria favorable al concejo. Sabemos de aquella disputa por las averiguaciones que se hicieron décadas después, cuando hubo que poner precio a los derechos de la villa.",
+    "texto": "Cada año el gobierno de Santa María elegía a dos o más escribanos para autorizar los documentos públicos. La villa defendió ese derecho, que atribuía a un privilegio de Enrique II, frente a los nuevos escribanos de la Corona. El litigio terminó con una ejecutoria favorable al concejo. A partir de averiguaciones posteriores, el historiador Alberto Marcos Martín sitúa hacia 1544 la venta de cuatro escribanías, al parecer a cien ducados cada una.",
     "certeza": "documentado",
     "fuentes": [
       {
@@ -341,6 +341,21 @@
         "titulo": "Miguel Ángel Zalama · Diego de Siloe y la torre de Santa María del Campo (Burgos)",
         "url": "https://dialnet.unirioja.es/descarga/articulo/2689362.pdf#page=7",
         "localizador": "P. 410 y nota 26. La nota remite a Primitivo Arroyo Gonzalo, pp. 51-52, para la hipótesis del terremoto."
+      }
+    ]
+  },
+  {
+    "id": "mod-testamento",
+    "fecha": "26 de diciembre de 1763",
+    "anio": 1763,
+    "titulo": "Un legado para las niñas de la escuela",
+    "texto": "Pedro Mahamud Aguado quiso que se premiara a las niñas más aplicadas de la escuela de Santa María del Campo. Para ello instituyó una fundación en su testamento ante Francisco de Paula Santos, escribano de la villa. Conocemos la voluntad del fundador por una orden de 1944 que resume el testamento. Queda por localizar la escritura original y averiguar cuándo se entregaron los primeros premios.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "BOE · Antecedentes de la fundación de Pedro Mahamud Aguado",
+        "url": "https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&p=1944%2F02%2F03%2Fpdfs%2FBOE-1944-34.pdf#page=13",
+        "localizador": "3 de febrero de 1944, n.º 34, pp. 954–955. Orden de 21 de enero, p. 955, primera columna, segundo resultando. Referencia retrospectiva al testamento de 1763."
       }
     ]
   },
