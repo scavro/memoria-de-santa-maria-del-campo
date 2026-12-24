@@ -49,6 +49,11 @@ class PruebasEdiciones(unittest.TestCase):
                 self.assertIn(fuente["url"], lectura.enlaces)
                 self.assertIn(fuente["titulo"], lectura.texto)
                 self.assertIn(fuente["localizador"], "".join(lectura.texto))
+        for registro in archivo["catalogo"]:
+            self.assertIn(registro["id"], ids)
+            self.assertIn(registro["url"], lectura.enlaces)
+            self.assertIn(registro["signatura"], lectura.texto)
+            self.assertIn(registro["texto"], lectura.texto)
         for fila in archivo["poblacion"]:
             self.assertIn(f'{fila["serie"]}-{fila["anio"]}', ids)
             self.assertIn(fila["fuente"], lectura.enlaces)
@@ -56,6 +61,30 @@ class PruebasEdiciones(unittest.TestCase):
             self.assertIn("foto-" + clave, ids)
             self.assertIn(foto["fuente"], lectura.enlaces)
             self.assertIn(foto["urlLicencia"], lectura.enlaces)
+
+
+    def test_inventario_y_signaturas(self):
+        inventario = (compilar.RAIZ / "investigacion/inventario.md").read_text(encoding="utf-8")
+        registros = compilar.datos()["catalogo"]
+        self.assertGreater(len(registros), 0)
+        enlaces = {r["url"] for r in registros}
+        self.assertEqual(len(enlaces), len(registros))
+        for episodio in compilar.datos()["episodios"]:
+            for f in episodio["fuentes"]:
+                if "pares.cultura.gob.es/ParesBusquedas20/catalogo/description/" in f["url"]:
+                    self.assertIn(f["url"], enlaces)
+        for r in registros:
+            self.assertIn(r["signatura"].partition(", apartado ")[0], inventario)
+            self.assertIn(r["url"], inventario)
+            self.assertIn(r["titulo"], inventario)
+            self.assertIn(r["texto"], inventario)
+
+    def test_subtitulos_sin_conexion(self):
+        web = compilar.RAIZ / "web"
+        cadena = (web / "js/subtitulos.js").read_text(encoding="utf-8").strip()
+        self.assertTrue(cadena.startswith("window.SUBTITULOS=") and cadena.endswith(";"))
+        vtt = (web / "media/villa.vtt").read_text(encoding="utf-8")
+        self.assertEqual(json.loads(cadena.split("=", 1)[1][:-1]), vtt)
 
 
 class PruebasValidacion(unittest.TestCase):
@@ -84,6 +113,16 @@ class PruebasValidacion(unittest.TestCase):
 
     def guardar(self, nombre, valor):
         (self.raiz / "datos" / f"{nombre}.json").write_text(json.dumps(valor), encoding="utf-8")
+
+    def test_catalogo_rechaza_enlaces_ajenos_y_duplicados(self):
+        entrada = dict(id="pares-paloma", fecha="1786", titulo="Título", texto="Casa.",
+                       archivo="Valladolid", signatura="CAJA 335,1", tipo="Ficha",
+                       url="https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2582947")
+        for cambio in (dict(url=self.url), dict(id="torre"), dict(tipo="Original"), dict(signatura="")):
+            with self.subTest(cambio=cambio):
+                self.guardar("catalogo", [dict(entrada, **cambio)])
+                with self.assertRaises(ValueError):
+                    compilar.datos(self.raiz)
 
     def test_orden_estable_personas_opcionales_y_escapado(self):
         archivo = compilar.compilar(self.raiz)

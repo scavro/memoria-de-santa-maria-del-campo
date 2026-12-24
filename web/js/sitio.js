@@ -7,10 +7,18 @@ const icon=(name,cl='')=>'<svg aria-hidden="true" class="'+cl+'"><use href="#'+n
 const esc=s=>String(s??'').replace(/[<>"'&]/g,k=>({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','&':'&amp;'}[k]));
 const repo='https://github.com/scavro/memoria-de-santa-maria-del-campo';
 const externo=(url,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(t)+'</a>';
-const numero=n=>Number(n).toLocaleString('de-DE');
+const formatoNumero=new Intl.NumberFormat('es-ES',{useGrouping:'always'});
+const numero=n=>formatoNumero.format(n);
 const mov=matchMedia('(prefers-reduced-motion: reduce)');
 const poner=(id,txt)=>{ $(id).innerHTML=txt; };
-const rutaFoto=k=>'web/imagenes/'+k+ (k.startsWith('cov')?'.jpg':'.webp');
+const impresos={'med-vinedo':'cov251','med-sello':'cov297','mod-sal':'sal','mod-floridablanca':'floridablanca','con-escuelas':'madoz','con-proteccion':'gaceta'};
+const recortes={
+ sal:['Censo de la Sal de 1631','P. 132, segunda fila. Distingue los 370 vecinos de las 1.299 personas.','#page=136'],
+ floridablanca:['Censo de Floridablanca de 1787','P. 2348. En la columna 902 figuran 1.203 personas, 588 varones y 615 mujeres.','#page=588'],
+ madoz:['El diccionario de Madoz en 1846','Tomo V, p. 367. En la columna derecha se detallan las dotaciones de las dos escuelas.','/page/367/'],
+ gaceta:['La iglesia en la Gaceta de Madrid','4 de junio de 1931, p. 1182. Busca «Santa María de Campos» bajo el encabezamiento de Burgos.','#page=2']
+};
+const rutaFoto=k=>recortes[k]?'video/documentos/'+k+'.png':'web/imagenes/'+k+(k.startsWith('cov')?'.jpg':'.webp');
 const selGrupo=(id,bt)=>todos(id+' button').forEach(b=>b.setAttribute('aria-pressed',String(b===bt)));
 function menu(on){
   $('#menu').classList.toggle('abierto',on);$('#hamb').setAttribute('aria-expanded',on);
@@ -134,5 +142,7 @@ peli.onerror=()=>poner('#fallovideo','No se pudo abrir la película. <a href="we
 if(location.protocol==='file:'&&window.SUBTITULOS){
   peli.querySelector('track').src=URL.createObjectURL(new Blob([window.SUBTITULOS],{type:'text/vtt'}));
 }
-const destacados=[['cov251','1269 · Una viña por un solar','Cartulario de Covarrubias'],['cov297','1311 · El sello del concejo','Cartulario de Covarrubias'],['cordon','1507 · La casa de la tradición','Detalle del cordón de piedra'],['boveda','Bajo las bóvedas','Interior de la Asunción']];
+const destacados=[['cov251','1269 · Una viña por un solar','Cartulario de Covarrubias'],['cov297','1311 · El sello del concejo','Cartulario de Covarrubias'],['cordon','1507 · La casa de la tradición','Detalle del cordón de piedra'],['boveda','Bajo las bóvedas','Interior de la Asunción'],
+ ['sal','1631 · El reparto de la sal','Censo de la Sal'],['floridablanca','1787 · La columna 902','Censo de Floridablanca'],
+ ['madoz','1846 · Las dos escuelas','Diccionario de Madoz'],['gaceta','1931 · Un monumento protegido','Gaceta de Madrid']];
 poner('#galeria',destacados.map(([k,a,b])=>'<button data-imagen="'+k+'"><img loading="lazy" alt="" src="'+rutaFoto(k)+'"><span>'+a+'</span><small>'+b+'</small></button>').join(''));

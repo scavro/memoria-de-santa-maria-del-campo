@@ -1,0 +1,23 @@
+{
+  "bytes": 88302213,
+  "cajas_mp4": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "fotogramas": 6800,
+  "planos": 38,
+  "segundos": 272,
+  "capitulos": 6,
+  "subtitulos": 62,
+  "paquetes_aac_identicos": 12751,
+  "fotogramas_1507_concordantes": 200,
+  "error_medio_luminancia_1507": 1.376,
+  "decodificacion_completa": true,
+  "sha256": {
+    "villa.mp4": "aa8ea55f518efc854575de90d4d345349e90c719a2e9a586d1d886f482e8ec42",
+    "portada-video.webp": "437825f8010190139d37a826baaebd4ebaf28fd1a088e953c1ab8c0b08c93bad",
+    "villa.vtt": "a574af94546b374ac52c4d885fe587d152b4b68ec049407ec09caac269037768"
+  }
+}

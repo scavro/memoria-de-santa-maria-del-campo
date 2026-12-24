@@ -19,9 +19,10 @@ class PruebasServidor(unittest.TestCase):
             "index.html": b"Portada", "archivo/index.html": b"Lectura",
             "web/media/villa.mp4": cls.video, "datos/prueba.json": b"[]",
             "investigacion/origen.md": b"Origen", "licencias/obra.txt": b"Autor",
-            "web/vacio": b"",
+            "web/vacio": b"", "video/documentos/madoz.png": b"Escuelas",
         }
         cls.privados = [
+            "video/guion.py", "video/documentos/nota.png", "video/audio/1.flac",
             ".git/config", ".trabajo/nota", "herramientas/servidor.py",
             "web/.env", "web/media/.trabajo/nota", "web/.git/config", "package.json",
         ]

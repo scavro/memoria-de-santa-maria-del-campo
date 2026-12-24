@@ -22,16 +22,21 @@ visor.addEventListener('click',e=>{if(e.target===visor){const r=visor.getBoundin
 function verFicha(id){
  const f=ficha(id);if(!f)return;
  const conexion=personas.filter(p=>p.episodios.includes(id));
+ const registros=catalogo.filter(r=>f.fuentes.some(fu=>fu.url===r.url));
+ const pagina=impresos[id];
  dialogo(f.titulo,'<p class="relato-fecha">'+esc(f.fecha)+' · '+esc(f.certeza)+'</p><p class="prosa">'+esc(f.texto)+'</p>'+
-   (['med-vinedo','med-sello'].includes(id)?'<button class="boton tinta" data-imagen="'+(id==='med-vinedo'?'cov251':'cov297')+'">'+icon('ojo')+' Ver la página impresa</button>':'')+
+   (pagina?'<button class="boton tinta" data-imagen="'+pagina+'">'+icon('ojo')+' Ver la página impresa</button>':'')+
+   (registros.length?'<h3>Referencia de catálogo</h3><p>Esta referencia procede de una descripción de archivo. Queda por cotejar el original.</p>'+registros.map(r=>'<button class="resultado" data-registro="'+esc(r.id)+'">'+esc(r.signatura)+icon('flecha')+'</button>').join(''):'')+
    '<h3>Fuentes</h3>'+f.fuentes.map(v=>'<div class="fuente">'+externo(v.url,v.titulo)+'<small>'+esc(v.localizador)+'</small></div>').join('')+
    (conexion.length?'<h3>Personas relacionadas</h3>'+conexion.map(p=>'<button class="resultado" data-persona="'+p.id+'">'+esc(p.nombre)+icon('flecha')+'</button>').join(''):'')+
    '<p class="fuente"><a href="archivo/index.html#'+id+'">Abrir en la edición de lectura</a></p>');
 }
 function verRegistro(id){
  const r=catalogo.find(x=>x.id===id);if(!r)return;
+ const relatos=episodios.filter(e=>e.fuentes.some(f=>f.url===r.url));
  dialogo(r.titulo,'<p class="relato-fecha">'+esc(r.fecha)+' · Referencia de catálogo</p><p class="prosa">'+esc(r.texto)+'</p>'+
    '<h3>'+esc(r.archivo)+'</h3><div class="fuente">'+externo(r.url,r.signatura)+'<small>'+esc(r.tipo)+' del Portal de Archivos Españoles · Ministerio de Cultura</small></div>'+
+   (relatos.length?'<h3>Leer la historia</h3><div class="fichas">'+relatos.map(e=>enlaceFicha(e.id)).join('')+'</div>':'')+
    '<p>Se ha consultado la descripción indexada. Queda pendiente leer el documento original. Si el portal limita el acceso, busca por la signatura en el archivo indicado.</p>'+
    '<p class="fuente"><a href="archivo/index.html#'+id+'">Abrir en la edición de lectura</a></p>');
 }
@@ -41,6 +46,12 @@ function verPersona(id){
 }
 function credito(k){
  const f=fotografias[k];
+ if(recortes[k]){
+  const id=Object.keys(impresos).find(id=>impresos[id]===k);
+  const [,pista,marca]=recortes[k];
+  const fuente=ficha(id).fuentes.find(f=>f.url.includes(marca));
+  return 'Detalle de la edición impresa. '+esc(pista)+' '+externo(fuente.url,fuente.titulo)+'.';
+ }
  if(f)return externo(f.fuente,f.titulo)+' · '+esc(f.autor)+' · '+externo(f.urlLicencia||f.fuente,f.licencia)+'. Versión WebP redimensionada para la web.';
  if(k==='portada')return 'Ilustración digital de la villa actual creada con IA para este proyecto. La composición toma como referencia las fotografías de '+externo(fotografias.perfil.fuente,fotografias.perfil.autor)+' y '+externo(fotografias.tejados.fuente,fotografias.tejados.autor)+'. '+externo('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+' · '+externo(repo+'/blob/main/investigacion/portada.md','Ficha de creación');
  if(k.startsWith('cov')){
@@ -50,9 +61,10 @@ function credito(k){
  return 'Instituto Geográfico Nacional y Sistema Cartográfico Nacional · '+externo('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+' scne.es · <a href="web/mapas/procedencia.json">Fuente cartográfica</a>';
 }
 function verImagen(k,mapa=false){
- const titulo=mapa?capas[k][1]:nombresFoto[k]||fotografias[k]?.titulo;
+ const titulo=mapa?capas[k][1]:recortes[k]?.[0]||nombresFoto[k]||fotografias[k]?.titulo;
+ const articulo=Object.keys(impresos).find(id=>impresos[id]===k);
  const url=mapa?'web/mapas/'+k+'.jpg':rutaFoto(k);
- dialogo(titulo,'<button id="amplia" aria-label="Cambiar ampliación" aria-pressed="false"><img src="'+url+'" alt="'+esc(titulo)+'"></button><p class="credito">'+credito(k)+'</p><p class="nota">Pulsa sobre la imagen para cambiar el aumento o <a href="'+url+'" target="_blank" rel="noopener">ábrela en otra pestaña</a>.</p>','imagen');
+ dialogo(titulo,'<button id="amplia" aria-label="Cambiar ampliación" aria-pressed="false"><img src="'+url+'" alt="'+esc(titulo)+'"></button><p class="credito">'+credito(k)+'</p><p class="nota">Pulsa sobre la imagen para cambiar el aumento o <a href="'+url+'" target="_blank" rel="noopener">ábrela en otra pestaña</a>.</p>'+(articulo?'<button class="texto-link" data-ficha="'+articulo+'">Leer el relato y sus fuentes '+icon('flecha')+'</button>':''),'imagen');
  $('#amplia').onclick=e=>{
    const b=e.currentTarget,grande=b.classList.toggle('grande');
    b.setAttribute('aria-pressed',String(grande));

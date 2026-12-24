@@ -9,7 +9,7 @@
     "datos": "python3 herramientas/compilar.py",
     "build": "npm run datos && npm run build:3d",
     "start": "python3 herramientas/servidor.py",
-    "test": "python3 -m unittest discover -s tests && node tests/web.mjs"
+    "test": "python3 -m unittest discover -s tests && node tests/web.mjs && node tests/accesibilidad.mjs"
   },
   "dependencies": {
     "three": "0.180.0"

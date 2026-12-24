@@ -2227,6 +2227,16 @@ window.ARCHIVO = {
   ],
   "catalogo": [
     {
+      "id": "pares-enrique",
+      "fecha": "9 de enero de 1371",
+      "titulo": "Una carta de Enrique II al concejo",
+      "texto": "La ficha describe una copia simple de una carta al concejo y a los hombres buenos de Santa María del Campo. Señala la página 3, imágenes 11 y 12. Falta cotejar la pieza con la noticia de un privilegio de 1372 para nombrar escribano.",
+      "archivo": "Archivo Histórico de la Nobleza",
+      "signatura": "OSUNA,C.2993,D.1, pieza 2",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13503353",
+      "tipo": "Ficha"
+    },
+    {
       "id": "pares-torremoronda",
       "fecha": "1497",
       "titulo": "El proceso con el señor de Torremoronda",
@@ -2267,6 +2277,46 @@ window.ARCHIVO = {
       "tipo": "Lista"
     },
     {
+      "id": "pares-rubio",
+      "fecha": "27 de mayo de 1577",
+      "titulo": "Diego Rubio al servicio de Alonso Larios",
+      "texto": "El expediente para pasar a Nueva España identifica al vecino Diego Rubio por el nombre de sus padres. La tramitación de la licencia no prueba que llegase a embarcar.",
+      "archivo": "Archivo General de Indias",
+      "signatura": "CONTRATACION,5226,N.3,R.4",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/133527",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-moreno",
+      "fecha": "15 de junio de 1616",
+      "titulo": "Un vecino en el séquito del gobernador de Soconusco",
+      "texto": "Miguel Moreno Galindo, vecino de Santa María del Campo, figura en la relación de criados de Juan de la Cueva. El asiento da los nombres de sus padres, Alonso de Polan y Bárbara Galindo.",
+      "archivo": "Archivo General de Indias",
+      "signatura": "CONTRATACION,5350,N.36",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/145890",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-gento",
+      "fecha": "22 de abril de 1628",
+      "titulo": "Martín Gento en la licencia del presidente de la Audiencia de Charcas",
+      "texto": "La relación de criados de Martín de Egües y Beaumont identifica a Martín Gento como natural de Santa María del Campo. Figuran también Pedro Gento y María Pérez, sus padres.",
+      "archivo": "Archivo General de Indias",
+      "signatura": "CONTRATACION,5400,N.44",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/148831",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-herencia",
+      "fecha": "1666",
+      "titulo": "La herencia de Santiago López Ropero",
+      "texto": "Francisca Gómez, vecina de Valladolid, disputó con Domingo y Gabriel Gómez, vecinos de Santa María, la posesión de bienes del difunto. El título de la causa deja abierto su resultado.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "PL CIVILES,FERNANDO ALONSO (F),CAJA 2031,4",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12708212",
+      "tipo": "Ficha"
+    },
+    {
       "id": "pares-propios",
       "fecha": "Hacia 1702–1710",
       "titulo": "Acuerdos sobre bienes de propios",
@@ -2274,6 +2324,16 @@ window.ARCHIVO = {
       "archivo": "Archivo Histórico de la Nobleza",
       "signatura": "BORNOS,C.803,D.16",
       "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3987623",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-aguilar",
+      "fecha": "23 de octubre de 1742",
+      "titulo": "Dos lugares de nacimiento para Miguel de Aguilar",
+      "texto": "El título indica Lences de Bureba. La descripción genealógica señala Santa María del Campo. Los testimonios de bautismo permitirían aclarar la contradicción.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "SALA DE HIJOSDALGO,CAJA 1100,20",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/468802",
       "tipo": "Ficha"
     },
     {
@@ -2294,6 +2354,16 @@ window.ARCHIVO = {
       "archivo": "Archivo de la Real Chancillería de Valladolid",
       "signatura": "PL CIVILES,FERNANDO ALONSO (D),CAJA 335,1",
       "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2582947",
+      "tipo": "Ficha"
+    },
+    {
+      "id": "pares-grano",
+      "fecha": "Junio de 1791",
+      "titulo": "Una ejecutoria sobre el hurto de grano",
+      "texto": "El título identifica, entre otros, a Julián de Prado, Antonio Mahamud y Martín Manso Santos. La enumeración de las partes no permite atribuir culpabilidad a ninguna de ellas.",
+      "archivo": "Archivo de la Real Chancillería de Valladolid",
+      "signatura": "REGISTRO DE EJECUTORIAS,CAJA 3600,63",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5832600",
       "tipo": "Ficha"
     },
     {

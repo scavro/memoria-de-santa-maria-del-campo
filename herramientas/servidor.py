@@ -25,7 +25,9 @@ def recurso(raiz, solicitud):
     if not ruta.startswith("/") or re.search(r"[\\\x00-\x1f\x7f]", ruta):
         return None
     partes = ruta[1:].split("/")
-    if partes != ["index.html"] and (len(partes) < 2 or partes[0] not in PUBLICAS):
+    recorte = (len(partes) == 3 and partes[:2] == ["video", "documentos"]
+               and partes[2] in {"madoz.png", "floridablanca.png", "gaceta.png", "sal.png"})
+    if not recorte and partes != ["index.html"] and (len(partes) < 2 or partes[0] not in PUBLICAS):
         return None
     archivo = raiz
     for parte in partes:
