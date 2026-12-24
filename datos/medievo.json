@@ -1,0 +1,302 @@
+[
+  {
+    "id": "med-origen",
+    "fecha": "Siglos X y XI",
+    "anio": 1000,
+    "titulo": "¿Quién fundó la villa?",
+    "texto": "Ningún documento consultado da el nombre de un fundador. El historiador Valentín de la Cruz propuso situar el nacimiento del pueblo en el siglo X, cuando se organizaban las tierras entre el Arlanza y el Arlanzón. Él mismo advertía de lo difícil que era encontrar noticias locales de aquella época. Las primeras pistas llegan a través de un camino y de unas fincas que cambiaron de manos.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=5",
+        "localizador": "pp. 587–590, en especial p. 588"
+      },
+      {
+        "titulo": "Elena Martín Martínez de Simón, La iglesia de la Asunción de Nuestra Señora de Santa María del Campo (2014)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/9b5ac5bd-5746-46ed-ab33-32836f681a62/content#page=2",
+        "localizador": "p. 514 y nota 1, que remite a Valentín de la Cruz"
+      }
+    ]
+  },
+  {
+    "id": "med-camino",
+    "fecha": "1074 · fecha discutida",
+    "anio": 1074,
+    "titulo": "Un camino en los fueros de Palenzuela",
+    "texto": "Para fijar los límites de Palenzuela, el texto de sus fueros sigue un sendero hasta el mojón donde se separa el camino de Santa María del Campo. A continuación menciona Negrillos. Las dos referencias juntas ayudan a reconocer el paisaje. ¿De cuándo son esas palabras? El texto atribuido a Alfonso VI se conoce a través de confirmaciones posteriores. No podemos asegurar que el nombre completo ya figurase allí en 1074.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Luciano Serrano, Colección diplomática de San Salvador de El Moral (1906)",
+        "url": "https://archive.org/download/coleccindiplom01elmo/coleccindiplom01elmo.pdf#page=104",
+        "localizador": "doc. II, pp. 17–30, deslinde en p. 20 y transmisión en p. 30"
+      },
+      {
+        "titulo": "Pablo Martín Prieto, Elementos de participación de la comunidad en la producción normativa medieval (2014)",
+        "url": "https://boe.es/biblioteca_juridica/anuarios_derecho/pdf/H/2014/ANU-H-2014-10001300043.pdf#page=16",
+        "localizador": "p. 28 y notas 67–68, sobre la datación problemática y las confirmaciones"
+      }
+    ]
+  },
+  {
+    "id": "med-campo",
+    "fecha": "1078 y 1086",
+    "anio": 1078,
+    "titulo": "El enigma de «Campo»",
+    "texto": "García Fortúnez y su hermana Estrocia donaron a San Millán de la Cogolla solares y derechos en un lugar llamado Campo. Al lado del nombre aparece Ciptatonga. Valentín de la Cruz identificó la pareja con Santa María y Ciadoncha. La propuesta merece cautela, pues la escritura también cita lugares de la Bureba. Otra donación de 1086 menciona Campo y una fundación. El monje Fernando fundó la iglesia de Santa Cruz de Ribarredonda. Ninguna de las dos escrituras relata el nacimiento de esta villa.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Becerro Galicano Digital, San Millán de la Cogolla",
+        "url": "https://www.ehu.eus/galicano/id466",
+        "localizador": "doc. 466, ff. 149r–149v, 30 de abril de 1078"
+      },
+      {
+        "titulo": "Becerro Galicano Digital, segunda versión de la misma donación",
+        "url": "https://www.ehu.eus/galicano/id469",
+        "localizador": "doc. 469, ff. 150r–150v, col. A del vuelto y nota de datación"
+      },
+      {
+        "titulo": "Becerro Galicano Digital, donación del monje Fernando",
+        "url": "https://www.ehu.eus/galicano/id427",
+        "localizador": "doc. 427, ff. 133r–134v, en especial 133v–134r, año 1086"
+      },
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=6",
+        "localizador": "pp. 588–589, notas 6–8, propuesta de identificación"
+      }
+    ]
+  },
+  {
+    "id": "med-vinedo",
+    "fecha": "18 de febrero de 1269",
+    "anio": 1269,
+    "titulo": "Una viña a cambio de un solar",
+    "texto": "Juan Martín, yerno de don Juanes del Chico, entregó al prior Gil y al cabildo de Covarrubias una viña junto al camino de Alberiza. A cambio recibió un solar en Santa María del Campo. La escritura identificaba el solar por una puerta y los nombres de varios vecinos, entre ellos don Pero y doña Maioro. El editor describe un pergamino de 19 centímetros de lado, cortado en dientes y con un sello de cera en el que se veían dos calderas. Hasta el modo de formalizar un trato ha quedado en la historia del pueblo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Luciano Serrano, Cartulario del Infantado de Covarrubias (1907)",
+        "url": "https://archive.org/download/cartulariodelinf02serr/cartulariodelinf02serr.pdf#page=251",
+        "localizador": "doc. LXV, p. 111. Archivo Colegial de Covarrubias, leg. III, n.º 5 según la edición"
+      }
+    ]
+  },
+  {
+    "id": "med-sello",
+    "fecha": "5 de agosto de 1311",
+    "anio": 1311,
+    "titulo": "El sello del concejo",
+    "texto": "Del pergamino pendía una trenza de algodón. Al extremo, un sello circular de cera mostraba a la Virgen sentada, con una flor de lis en la mano derecha y el Niño en la izquierda. La inscripción identificaba al concejo de Santa María del Campo. La carta recogía un trato con Domingo Pérez, hijo de doña Urraca. El cabildo de Covarrubias le cedía sus bienes en el pueblo a cambio de diez maravedíes y una viña llamada del Hospital de Allende el Río.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Luciano Serrano, Cartulario del Infantado de Covarrubias (1907)",
+        "url": "https://archive.org/download/cartulariodelinf02serr/cartulariodelinf02serr.pdf#page=297",
+        "localizador": "doc. CXXII, p. 157. Archivo Colegial de Covarrubias, leg. V, n.º 8 según la edición"
+      }
+    ]
+  },
+  {
+    "id": "med-negrillos",
+    "fecha": "1 de septiembre de 1335",
+    "anio": 1335,
+    "titulo": "Los vecinos de Negrillos cambian de casa",
+    "texto": "Los vecinos de Negrillos dejaron su aldea a campana repicada. Según la petición que llegó al obispo de Burgos, los vecinos sufrían robos, heridas y muertes a manos de señores y otros poderosos. Se instalaron en la cercana Santa María del Campo, bajo el señorío de Juan Núñez. La carta episcopal de 1335, conocida por un extracto publicado, trata de la unión de las iglesias. Las familias ya se habían trasladado cuando se redactó.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=14",
+        "localizador": "p. 597, apartado Negrillos. Extracto de la carta episcopal fechada en Burgos, sin signatura publicada"
+      }
+    ]
+  },
+  {
+    "id": "med-tributos",
+    "fecha": "1352",
+    "anio": 1352,
+    "titulo": "Treinta cargas de cebada y diez de trigo",
+    "texto": "El Libro Becerro de las Behetrías permite entrar en las cuentas del concejo. Santa María, en la merindad de Candemuñó, tenía por señor a Martín Gil, hijo de Juan Alfonso. Los hombres de una behetría podían intervenir en la elección de su señor. El concejo le entregaba cada año cuarenta cargas de cereal, treinta de cebada y diez de trigo. Al rey le correspondían 502 maravedíes por la martiniega y los derechos que la acompañaban, además de otros tributos. Cada divisero, uno de los señores con derechos en el lugar, recibía seis maravedíes por San Juan.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Libro famoso de las Behetrías de Castilla, edición de Fabián Hernández (1866)",
+        "url": "https://castellavetula.wordpress.com/wp-content/uploads/2012/07/1866-becerro-de-las-behetricc81as.pdf#page=379",
+        "localizador": "Candemuñó, Santa María del Canpo, ff. 175v–176r de la edición, imágenes 379–380"
+      },
+      {
+        "titulo": "Archivo General de Simancas, 670 años del Libro becerro de las behetrías de Castilla (2022)",
+        "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/destacados/2022/670-anos-libro-becerro-behetrias.html",
+        "localizador": "La pesquisa de 1351–1352, facultad de elección y copias conservadas"
+      }
+    ]
+  },
+  {
+    "id": "med-cerrato",
+    "fecha": "1352",
+    "anio": 1352,
+    "titulo": "Escuderos, Bustillo y Torremoronta",
+    "texto": "El río acerca lugares que las cuentas medievales separaban. A Escuderos y Torremoronta hay que buscarlos en la merindad de Cerrato. Escuderos era behetría y pagaba al rey sesenta maravedíes de martiniega por sí y otros treinta y tres por Bustillo, ya despoblado. Torremoronta aparece como Tordemoranta, lugar solariego de Juan García Manrique. Donde debían anotarse los derechos del señor quedó un hueco. El silencio del libro impide saber cuánto se le entregaba.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Libro famoso de las Behetrías de Castilla, edición de Fabián Hernández (1866)",
+        "url": "https://castellavetula.wordpress.com/wp-content/uploads/2012/07/1866-becerro-de-las-behetricc81as.pdf#page=37",
+        "localizador": "Cerrato, Escuderos y Tordemoranta, ff. 4v–5r de la edición, imágenes 37–38"
+      },
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=15",
+        "localizador": "pp. 597–599, apartados Bustillo, Torremoronta y Escuderos"
+      }
+    ]
+  },
+  {
+    "id": "med-escribano",
+    "fecha": "Década de 1370",
+    "anio": 1372,
+    "titulo": "Un privilegio para nombrar escribano",
+    "texto": "Un privilegio de Enrique II permitió al pueblo nombrar a su escribano público, según una noticia que publicó Luciano Serrano. Aquel oficial daba fe de los actos que pasaban ante él. El editor fechó el privilegio el 9 de enero de 1372. El Portal de Archivos Españoles describe una copia de una carta de Enrique II a este concejo, fechada un año antes, también un 9 de enero. Falta comparar los textos para saber si se refieren al mismo acto.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Luciano Serrano, Cartulario del Infantado de Covarrubias (1907)",
+        "url": "https://archive.org/download/cartulariodelinf02serr/cartulariodelinf02serr.pdf#page=251",
+        "localizador": "p. 111, nota 1, remisión a Silos, ms. 8, f. 178"
+      },
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=9",
+        "localizador": "p. 592, nota 15 e indicación de 1372"
+      },
+      {
+        "titulo": "Ministerio de Cultura, PARES, descripción de una copia simple de carta plomada de Enrique II",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13503353",
+        "localizador": "Archivo Histórico de la Nobleza, OSUNA,C.2993,D.1, pieza 2, p. 3, imágenes 11–12 según catálogo. Fecha descrita de 1371. Imágenes sin cotejar"
+      }
+    ]
+  },
+  {
+    "id": "med-justicia",
+    "fecha": "1427–1439",
+    "anio": 1427,
+    "titulo": "Dónde llevar un pleito",
+    "texto": "Si alguien tenía un litigio en tierras de Muñó, podía intentar que lo resolviesen los alcaldes de Santa María del Campo o los de Mahamud. Así lo contó, para quejarse, el alcalde de Muñó ante las autoridades de Burgos en 1427. La ciudad reclamaba el control sobre la justicia de la merindad. En 1439 destinó 2.500 maravedíes a enviar a Diego Gómez de Celada a Valladolid para seguir los pleitos que mantenía con Santa María, Mahamud y Presencio.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Juan Antonio Bonachía Hernando, Labradores contra labradores. Conflictos señoriales en la merindad de Muñó",
+        "url": "https://medievalistas.es/wp-content/uploads/2024/06/12-1.pdf#page=7",
+        "localizador": "pp. 171–172, notas 23 y 25. Archivo Municipal de Burgos, Actas de 1426–1427, f. LXVIIIv, y de 1439, f. 12"
+      }
+    ]
+  },
+  {
+    "id": "med-alonso",
+    "fecha": "12 de mayo de 1432",
+    "anio": 1432,
+    "titulo": "Alonso Fernández, vecino y testigo",
+    "texto": "En la capilla de Santa Ana del monasterio de El Moral se formalizó la cesión a censo perpetuo de la aldea despoblada de Espinosa al concejo de Balbás. Entre los testigos estaba Alonso Fernández. El escribano dejó dos pistas para distinguirlo de tantos otros hombres con el mismo nombre. Era hijo de Domingo Fernández de Barrio y vecino de Santa María del Campo. Su nombre quedó así en un pergamino sobre tierras de otro pueblo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Luciano Serrano, Colección diplomática de San Salvador de El Moral (1906)",
+        "url": "https://archive.org/download/coleccindiplom01elmo/coleccindiplom01elmo.pdf#page=268",
+        "localizador": "doc. CVI, pp. 184–185, testigos en p. 185. Archivo de El Moral, leg. IV, n.º III según la edición"
+      }
+    ]
+  },
+  {
+    "id": "med-juan-ii",
+    "fecha": "1451–1452",
+    "anio": 1451,
+    "titulo": "Juan II y el cerco de Palenzuela",
+    "texto": "Durante la campaña contra los hombres del almirante de Castilla en Palenzuela, Juan II se alojó en Santa María del Campo, según la reconstrucción de Valentín de la Cruz. La comitiva siguió después hacia el convento de San Francisco, junto al puente de Palenzuela. En febrero de 1452, los vecinos de Quintana del Puente declararon sobre los daños y los tributos de aquellos meses. Entre quienes acudieron al cerco se mencionan las hermandades de Balbás y del Campo. La segunda se ha identificado con la de esta villa.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=11",
+        "localizador": "pp. 593–595, referencias a la Crónica de Juan II y a El Moral"
+      },
+      {
+        "titulo": "Luciano Serrano, Colección diplomática de San Salvador de El Moral (1906)",
+        "url": "https://archive.org/download/coleccindiplom01elmo/coleccindiplom01elmo.pdf#page=279",
+        "localizador": "doc. CXIII, p. 195, declaraciones de 25 de febrero de 1452. Archivo de El Moral, leg. IV, n.º VI según la edición. Véase también la nota de pp. 196–197"
+      }
+    ]
+  },
+  {
+    "id": "med-parroquia",
+    "fecha": "22 de junio de 1465",
+    "anio": 1465,
+    "titulo": "Quiénes servían en la parroquia",
+    "texto": "Una noticia del archivo parroquial permite imaginar la actividad de la Asunción en el siglo XV. Valentín de la Cruz resumió un documento que contaba doce presbíteros beneficiados, cuatro diáconos y ocho acólitos. La relación distingue los distintos servicios de la iglesia. No permite calcular cuántas personas vivían entonces en el pueblo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Valentín de la Cruz, Notas para la historia de Santa María del Campo (1971)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=12",
+        "localizador": "p. 595, noticia de un documento de la parroquia sin signatura publicada"
+      }
+    ]
+  },
+  {
+    "id": "med-privilegios",
+    "fecha": "1486–1494",
+    "anio": 1486,
+    "titulo": "Treinta días para presentar los privilegios",
+    "texto": "En 1486 seguía en disputa quién podía impartir justicia. Los Reyes Católicos dieron a Santa María del Campo, Mahamud y Presencio treinta días para presentar sus privilegios originales. Burgos había cuestionado la autenticidad de los documentos. En diciembre de 1494 el concejo burgalés recibió noticia de una sentencia que reconocía a las villas la posesión de la jurisdicción y reservaba a Burgos la propiedad. La ciudad decidió insistir en sus reclamaciones para evitar que sus derechos prescribiesen.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Juan Antonio Bonachía Hernando, Labradores contra labradores. Conflictos señoriales en la merindad de Muñó",
+        "url": "https://medievalistas.es/wp-content/uploads/2024/06/12-1.pdf#page=12",
+        "localizador": "p. 176, notas 49–52. Archivo Municipal de Burgos, Libros 148, f. LXVI y Actas de 1494, ff. 254v y 261v, con actuaciones posteriores en 1495"
+      }
+    ]
+  },
+  {
+    "id": "med-bovedas",
+    "fecha": "1491 y finales del siglo XV",
+    "anio": 1491,
+    "titulo": "Cómo fechar una bóveda",
+    "texto": "En 1491, el obispo Luis de Acuña visitó las obras de la Asunción y concedió indulgencias para ayudar a terminarlas. Para fechar las bóvedas, la historiadora Elena Martín Martínez de Simón se fijó en los nervios curvos de piedra que enlazan unos tramos con otros. Al compararlos con otros edificios, propuso que parte de lo que se creía del siglo XVI pudo hacerse a finales del XV. La relación con el maestro Simón de Colonia sigue siendo una atribución.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Elena Martín Martínez de Simón, La iglesia de la Asunción de Nuestra Señora de Santa María del Campo (2014)",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/9b5ac5bd-5746-46ed-ab33-32836f681a62/content#page=17",
+        "localizador": "pp. 514 y 528–530, hipótesis de datación y atribución, en especial las conclusiones de pp. 529–530"
+      }
+    ]
+  },
+  {
+    "id": "med-hermandad",
+    "fecha": "Junio y julio de 1495",
+    "anio": 1495,
+    "titulo": "Desde Sevilla hasta la junta de Santa María",
+    "texto": "El 1 de junio, el cabildo de Sevilla mandó pagar 15.000 maravedíes a su procurador Francisco Pinelo. Habían calculado cincuenta días para su misión en la Junta de la Hermandad de Santa María del Campo. El 15 de julio se expidió en la villa una orden de cobro para los concejos de la provincia sevillana. Las cuentas conservadas en Sevilla recuerdan también el dinero acordado para reclutar peones. La Corona también aprovechó la reunión para acordar cómo recaudar impuestos. Era la Junta de la Hermandad, una institución distinta de las juntas de las behetrías.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Deborah Kirschberg Schenck, Archivo Municipal de Sevilla, Catálogo de los Papeles del Mayordomazgo del siglo XV, VII (2014)",
+        "url": "https://icas.sevilla.org/ficheros/ams_15_catalogo_siglo_15_07_compressed.pdf#page=129",
+        "localizador": "n.º 8130, p. 127. Sección XV, Papeles del Mayordomazgo, 1495, caja 80, n.º 13, f. 58r"
+      },
+      {
+        "titulo": "Deborah Kirschberg Schenck, Archivo Municipal de Sevilla, Catálogo de los Papeles del Mayordomazgo del siglo XV, VII (2014)",
+        "url": "https://icas.sevilla.org/ficheros/ams_15_catalogo_siglo_15_07_compressed.pdf#page=133",
+        "localizador": "n.º 8149, pp. 131–132. Orden de 15 de julio de 1495. Véanse también los números 8168 y 8271"
+      },
+      {
+        "titulo": "José Manuel Triano Milán, ¿Un nuevo sistema de fiscalidad extraordinaria? La Santa Hermandad de los Reyes Católicos (2018)",
+        "url": "https://revistas.usal.es/uno/index.php/Studia_H_Historia_Medieval/es/article/download/shhme2018362171197/19776/67114#page=6",
+        "localizador": "p. 176 y nota 22, sobre el encabezamiento de alcabalas y tercias en 1495"
+      }
+    ]
+  }
+]

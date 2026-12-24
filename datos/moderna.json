@@ -1,0 +1,497 @@
+[
+  {
+    "id": "mod-corte",
+    "fecha": "Septiembre de 1507",
+    "anio": 1507,
+    "titulo": "Una corte de luto en Santa María",
+    "texto": "La reina Juana I llegó a Santa María del Campo en el viaje que emprendió con los restos de su esposo, Felipe I. La corte compartió la villa con sus vecinos y siguió gobernando desde aquí. El 15 de septiembre, procuradores de Toledo, Córdoba y Granada plantearon a Fernando el Católico varias cuestiones sobre el funcionamiento de la Inquisición. La Real Academia de la Historia conserva el rastro de aquella intervención en un manuscrito de cinco folios.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Real Academia de la Historia · Colección Salazar y Castro",
+        "url": "https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=244",
+        "localizador": "Inventario 1396, A-12, ff. 195-199. Santa María del Campo, 15-IX-1507. Descripción del manuscrito."
+      },
+      {
+        "titulo": "Universidad de Burgos · Primer viaje de Carlos V a Burgos",
+        "url": "https://carlosv.ubu.es/los-siete-viajes-de-carlos-v-en-burgos/primer-viaje-de-carlos-v-a-burgos/",
+        "localizador": "Apartado «27 de febrero de 1520», recapitulación de la estancia de 1507."
+      }
+    ]
+  },
+  {
+    "id": "mod-cordon",
+    "fecha": "1507 · Memoria oral",
+    "anio": 1507,
+    "titulo": "La casa que los vecinos señalan",
+    "texto": "En la parte baja de la villa, un cordón tallado en piedra da nombre a la casa donde, según la memoria local, durmió la reina. Cuando un investigador preguntó a los mayores del pueblo, varios señalaron la misma portada. El Ayuntamiento recoge esa identificación. Los documentos de la corte confirman la estancia de Juana en Santa María, aunque ninguno de los consultados precisa en qué casa se alojó.",
+    "certeza": "tradición",
+    "fuentes": [
+      {
+        "titulo": "Fundación Joaquín Díaz · Itinerario de una locura de amor",
+        "url": "https://funjdiaz.net/folklore/07ficha.php?ID=2672&NUM=267",
+        "localizador": "Revista de Folklore, 267 (2003), apartado «La Casa del Cordón de Santa María del Campo». Entrevistas a vecinos."
+      },
+      {
+        "titulo": "Ayuntamiento de Santa María del Campo · Casa del Cordón",
+        "url": "https://www.santamariadelcampo.es/lugares-de-interes/casa-del-cordon",
+        "localizador": "Ficha municipal del edificio y su fachada del siglo XVI."
+      }
+    ]
+  },
+  {
+    "id": "mod-cisneros",
+    "fecha": "Septiembre de 1507",
+    "anio": 1507,
+    "titulo": "La carta de Cisneros y el capelo de Mahamud",
+    "texto": "El 20 de septiembre, Francisco Jiménez de Cisneros escribió desde Santa María del Campo al cabildo de Toledo. Entre otros asuntos, le pidió que dejara de votar con habas, sobre todo cuando se trataba de administrar justicia. Ya firmaba como cardenal. La ceremonia pública de imposición del capelo, el sombrero que distinguía su dignidad, se celebró en la vecina Mahamud. Las fuentes la relacionan con el luto que guardaba la corte en Santa María.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "J. Carlos Vizuete Mendoza · Cartas de Cisneros al cabildo de Toledo",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/7149583.pdf#page=16",
+        "localizador": "Edición de 2019, carta 31, p. 236. Archivo de la Catedral de Toledo, Secretaría Capitular I, caja 7, carpeta 4."
+      },
+      {
+        "titulo": "José Carlos Vizuete Mendoza · Cartas de Cisneros al cabildo de la catedral de Toledo (1495-1515)",
+        "url": "https://www.academia.edu/164814885/J_C_VIZUETE_MENDOZA_Cartas_de_Cisneros_al_cabildo_de_la_catedral_de_Toledo_1495_1515_Real_Academia_de_Bellas_Artes_y_Ciencias_Hist%C3%B3ricas_de_Toledo_Toledo_2025",
+        "localizador": "Real Academia de Bellas Artes y Ciencias Históricas de Toledo, 2025, nota 328 sobre la imposición del capelo."
+      }
+    ]
+  },
+  {
+    "id": "mod-sobrecarta",
+    "fecha": "1 de octubre de 1507",
+    "anio": 1507,
+    "titulo": "Un sello para un escribano de Burgos",
+    "texto": "En Santa María se expidió en nombre de Juana una sobrecarta, un documento que volvía a ordenar el cumplimiento de una disposición anterior. En ella se reconocía a Jerónimo de Valladolid la escribanía de la Hermandad de Burgos, discutida por Gonzalo Pérez de Cartagena. En un solo folio con sello de placa quedó también recogida la concesión que Isabel y Fernando habían hecho quince años antes en Olmedo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Fondo archivístico de la Fundación Sancho el Sabio Fundazioa (Vitoria-Gasteiz) · Sobrecarta de la reina Juana",
+        "url": "https://artxiboa.sanchoelsabio.eus/index.php/fss-ud161594",
+        "localizador": "ES. 1059. AFSS 0010-204-FSS_A.F.A._CARTAGENA,N.1532/D.53. Ficha, fecha de emisión y contenido."
+      }
+    ]
+  },
+  {
+    "id": "mod-carlos",
+    "fecha": "27 y 28 de febrero de 1520",
+    "anio": 1520,
+    "titulo": "Carlos I hace noche camino de Torquemada",
+    "texto": "Años después de la estancia de su madre, el joven Carlos I salió de Burgos tras la comida del 27 de febrero. Cenó y pasó la noche en Santa María del Campo. Al día siguiente, después de comer, tomó el camino de Torquemada. La Universidad de Burgos propone la Casa del Cordón como posible alojamiento. El itinerario permite seguir el viaje con más seguridad que identificar la habitación del rey.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Universidad de Burgos · Carlos V en Burgos",
+        "url": "https://carlosv.ubu.es/los-siete-viajes-de-carlos-v-en-burgos/primer-viaje-de-carlos-v-a-burgos/",
+        "localizador": "Primer viaje, apartado «27 de febrero de 1520». Itinerario de los días 27 y 28."
+      }
+    ]
+  },
+  {
+    "id": "mod-carlos1523",
+    "fecha": "27 y 28 de agosto de 1523",
+    "anio": 1523,
+    "titulo": "Carlos I vuelve por el camino de Torquemada",
+    "texto": "En 1520 Carlos I había salido de Santa María del Campo rumbo a Torquemada. Tres años después hizo el camino en sentido contrario. El 27 de agosto llegó desde Torquemada, cenó y pasó la noche en la villa. Al día siguiente, después de almorzar, partió hacia Arcos. La Universidad de Burgos apunta que pudo alojarse en el palacio de los Barahona. El itinerario deja abierta esa cuestión.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Universidad de Burgos · Segundo viaje de Carlos V a Burgos",
+        "url": "https://carlosv.ubu.es/los-siete-viajes-de-carlos-v-en-burgos/segundo-viaje-de-carlos-v-a-burgos/",
+        "localizador": "Itinerario de los días 27 y 28 de agosto de 1523. El alojamiento en el palacio se presenta como posible."
+      },
+      {
+        "titulo": "Universidad de Burgos · Primer viaje de Carlos V a Burgos",
+        "url": "https://carlosv.ubu.es/los-siete-viajes-de-carlos-v-en-burgos/primer-viaje-de-carlos-v-a-burgos/",
+        "localizador": "Apartado del 27 de febrero de 1520. Salida hacia Torquemada al día siguiente."
+      }
+    ]
+  },
+  {
+    "id": "mod-torre",
+    "fecha": "2 y 16 de diciembre de 1527",
+    "anio": 1527,
+    "titulo": "Una torre nueva donde ya había campanas",
+    "texto": "El concejo y los clérigos eligieron el dibujo de Diego de Siloé. Fernando Aguado, vecino del pueblo, había ofrecido ejecutar la obra por menos dinero, pero no la empezó. El 2 de diciembre, en Burgos, Siloé aceptó las condiciones de aquella oferta. El día 16 contrató en la villa una torre en el mismo sitio que ocupaba el viejo campanario. Se pactaron 650.000 maravedíes, otros treinta ducados por la traza y seis años de plazo, prorrogables si a la iglesia le faltaban fondos.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Luciano Huidobro · Diego de Siloe. Nuevos datos sobre sus obras",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/adf98686-76b1-4813-a0c5-8f188d51c792/content#page=5",
+        "localizador": "Documentos 1 y 2, pp. 10-15. Ubicación y coste en p. 13, fecha en p. 14 y prórroga en p. 15."
+      },
+      {
+        "titulo": "Miguel Ángel Zalama · Diego de Siloe y la torre de Santa María del Campo (Burgos)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/2689362.pdf#page=2",
+        "localizador": "Pp. 405-406. La contratación es anterior al comienzo efectivo de las obras."
+      }
+    ]
+  },
+  {
+    "id": "mod-pecheros",
+    "fecha": "1528",
+    "anio": 1528,
+    "titulo": "Las cuentas de 496 vecinos",
+    "texto": "El recuento fiscal registra 496 vecinos pecheros en Santa María del Campo. Eran las unidades familiares o fiscales que contribuían al servicio real. La tabla distingue 118.960 maravedíes pagados y 102.000 asignados. Comparar ese asiento con los 173 pecheros de Mahamud y los 162 de Presencio da una idea del peso de la villa en su comarca. Para conocer cuántas personas vivían en cada casa haría falta otro tipo de registro.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "INE · Censo de Pecheros, 1528, tomo I",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_pecheros/tomo1.pdf#page=74",
+        "localizador": "Burgos, p. 54, fol. 33v, inscripción 199. Cuadro del servicio real, p. 74."
+      },
+      {
+        "titulo": "Juan Antonio Bonachía Hernando · Conflictos señoriales en la merindad de Muñó",
+        "url": "https://medievalistas.es/wp-content/uploads/2024/06/12-1.pdf#page=6",
+        "localizador": "P. 170. Comparación de los tres núcleos."
+      }
+    ]
+  },
+  {
+    "id": "mod-salas",
+    "fecha": "1528-1537",
+    "anio": 1528,
+    "titulo": "La torre que los vecinos quisieron más alta",
+    "texto": "Los trabajos tardaron en arrancar. En junio de 1528 todavía se discutía quién debía hacer la obra. Tras la marcha de Siloé a Granada, Juan de Salas quedó a cargo. Cuando la torre estaba casi concluida, los promotores quisieron darle más altura. En 1534 se acordó derribar el tercer cuerpo, de ocho lados, y sustituirlo por otro cuadrado. El cambio ayuda a entender por qué la silueta que se ve desde los campos se aparta del primer proyecto.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Luciano Huidobro · Diego de Siloe. Nuevos datos sobre sus obras",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/adf98686-76b1-4813-a0c5-8f188d51c792/content#page=4",
+        "localizador": "P. 9. Contratación adicional de 1531 y declaración de Juan de Salas de 1533."
+      },
+      {
+        "titulo": "Miguel Ángel Zalama · Diego de Siloe y la torre de Santa María del Campo (Burgos)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/2689362.pdf#page=3",
+        "localizador": "Pp. 406-408. Sentencia de 1528, acuerdo de 11 de marzo de 1534 y nuevas trazas."
+      }
+    ]
+  },
+  {
+    "id": "mod-salamanca",
+    "fecha": "1539–1541",
+    "anio": 1539,
+    "titulo": "Tres bachilleres de Santa María del Campo en Salamanca",
+    "texto": "El 10 de mayo de 1539, Alonso Fernández obtuvo el grado de bachiller en Medicina en Salamanca. Un año después, el 11 de mayo, Francisco de León se graduó en Derecho Canónico. El 6 de julio de 1541, Pedro Fernández obtuvo el grado de bachiller en Derecho Civil. En los libros de grados, Noemí Cubas Martín encontró a los tres como naturales de Santa María del Campo. En su estudio, añade entre corchetes la diócesis de Burgos para precisar a qué localidad se refiere.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Noemí Cubas Martín · Salamanca y Coímbra, universidades peninsulares del Renacimiento",
+        "url": "https://gredos.usal.es/bitstream/handle/10366/122920/DHMMC_cubasmartin_apendice.pdf?sequence=3#page=151",
+        "localizador": "Vol. II, apéndice documental, p. 151. Alonso Fernández, 10 de mayo de 1539. AUSA 575, f. 101r."
+      },
+      {
+        "titulo": "Noemí Cubas Martín · Salamanca y Coímbra, universidades peninsulares del Renacimiento",
+        "url": "https://gredos.usal.es/bitstream/handle/10366/122920/DHMMC_cubasmartin_apendice.pdf?sequence=3#page=241",
+        "localizador": "Vol. II, apéndice documental, p. 241. Francisco de León, 11 de mayo de 1540. AUSA 576, f. 49v."
+      },
+      {
+        "titulo": "Noemí Cubas Martín · Salamanca y Coímbra, universidades peninsulares del Renacimiento",
+        "url": "https://gredos.usal.es/bitstream/handle/10366/122920/DHMMC_cubasmartin_apendice.pdf?sequence=3#page=157",
+        "localizador": "Vol. II, apéndice documental, p. 157. Pedro Fernández, 6 de julio de 1541. AUSA 579, f. 34r."
+      }
+    ]
+  },
+  {
+    "id": "mod-escribanos",
+    "fecha": "Hacia 1544",
+    "anio": 1544,
+    "titulo": "Quién podía dar fe en la villa",
+    "texto": "Cada año el gobierno de Santa María elegía a dos o más escribanos para autorizar los documentos públicos. La villa defendió ese derecho, que atribuía a un privilegio de Enrique II, cuando la Corona intentó vender cuatro plazas. El litigio terminó con una ejecutoria favorable al concejo. Sabemos de aquella disputa por las averiguaciones que se hicieron décadas después, cuando hubo que poner precio a los derechos de la villa.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Alberto Marcos Martín · La venta al duque de Lerma de las once villas de behetría de Castilla la Vieja",
+        "url": "https://www.tellotellez.com/wp-content/uploads/2020/12/74.pdf#page=70",
+        "localizador": "Pp. 69-70. El autor da 1544 como fecha aproximada de la venta. Investigaciones de 1608 en el Archivo General de Simancas."
+      }
+    ]
+  },
+  {
+    "id": "mod-rubio",
+    "fecha": "27 de mayo de 1577",
+    "anio": 1577,
+    "titulo": "Diego Rubio prepara el viaje a Nueva España",
+    "texto": "El Archivo General de Indias conserva un expediente para viajar a Nueva España a nombre de Diego Rubio, vecino de Santa María e hijo de Pedro Fernández y María Rubio. Figura al servicio de Alonso Larios, maestrescuela de la catedral de Nueva Galicia. Para las familias del pueblo, los papeles que exigía la Casa de la Contratación han dejado un rastro de nombres, parentescos y destinos previstos. La licencia por sí sola no acredita la llegada.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Cultura · Archivo General de Indias · Diego Rubio",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/133527",
+        "localizador": "PARES, CONTRATACION,5226,N.3,R.4. Fecha de formación, alcance e índice geográfico."
+      }
+    ]
+  },
+  {
+    "id": "mod-vecinos",
+    "fecha": "1591",
+    "anio": 1591,
+    "titulo": "Cuatrocientas treinta y seis unidades vecinales",
+    "texto": "En la relación de la Corona de Castilla, Santa María del Campo figura con 436 vecinos. La tabla distingue 420 pecheros y 16 clérigos. Cada cifra responde a una categoría fiscal. Para comparar con 1528 interesa la columna de pecheros, aunque también cambiaron los procedimientos de recuento. La resta de estos totales no mide cuántas personas se fueron del pueblo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "INE · Censo de Pecheros, 1528, tomo I",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_pecheros/tomo1.pdf#page=105",
+        "localizador": "Burgos, cuadro «Población en el censo de 1591», p. 85, inscripción 199."
+      }
+    ]
+  },
+  {
+    "id": "mod-lerma",
+    "fecha": "1608-1610",
+    "anio": 1608,
+    "titulo": "El precio de gobernar Santa María",
+    "texto": "Santa María encabezaba las villas de behetría de Castilla la Vieja, con una larga tradición de gobierno propio. En 1608, los oficiales de la Corona averiguaron cuánto valían los derechos que iban a pasar al duque de Lerma. A efectos de la tasación contaron 585 vecinos y aplicaron fracciones a determinadas categorías, entre ellas las viudas. La escritura de venta de la jurisdicción de Santa María se despachó el 2 de octubre de 1610. Lo que cambiaba de manos era el poder señorial sobre la villa.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Alberto Marcos Martín · La venta al duque de Lerma de las once villas de behetría de Castilla la Vieja",
+        "url": "https://www.tellotellez.com/wp-content/uploads/2020/12/74.pdf#page=68",
+        "localizador": "Pp. 66-70. Archivo General de Simancas, Dirección General del Tesoro, inventario 24, leg. 335."
+      },
+      {
+        "titulo": "Alberto Marcos Martín · La venta al duque de Lerma de las once villas de behetría de Castilla la Vieja",
+        "url": "https://www.tellotellez.com/wp-content/uploads/2020/12/74.pdf#page=89",
+        "localizador": "P. 88, nota 74, escritura de Santa María. P. 98, nota 97, alcabalas y tercias."
+      }
+    ]
+  },
+  {
+    "id": "mod-pasajeros",
+    "fecha": "1616 y 1628",
+    "anio": 1616,
+    "titulo": "Dos familias en los papeles de Indias",
+    "texto": "En 1616, Miguel Moreno Galindo, hijo de Alonso de Polan y Bárbara Galindo, figura como vecino de Santa María en el séquito del gobernador de Soconusco que preparaba viaje a Nueva España. Doce años más tarde, el expediente del presidente de la Audiencia de Charcas incluye a Martín Gento, hijo de Pedro Gento y María Pérez. De Martín dice que era natural de Santa María. Es una distinción importante para quien busca sus raíces. La vecindad de Miguel prueba su vínculo con el pueblo, aunque pudo haber nacido en otro lugar.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Cultura · Archivo General de Indias · Juan de la Cueva",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/145890",
+        "localizador": "PARES, CONTRATACION,5350,N.36. Licencia de 15-VI-1616, relación de criados."
+      },
+      {
+        "titulo": "Ministerio de Cultura · Archivo General de Indias · Martín de Egües y Beaumont",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/148831",
+        "localizador": "PARES, CONTRATACION,5400,N.44. Licencia de 22-IV-1628, relación de criados."
+      }
+    ]
+  },
+  {
+    "id": "mod-sal",
+    "fecha": "1631",
+    "anio": 1631,
+    "titulo": "Contar a las personas para repartir la sal",
+    "texto": "En una de las relaciones del partido de Burgos, la fila de Santa María ocupa apenas una línea. Distingue 370 vecinos de 1.299 personas y añade 3.600 cabezas de ganado menor y 142 de ganado mayor. Para repartir la sal importaban tanto los hogares como los animales. La cifra de 270 que figura en la columna de reparto cambia en otra relación, donde se anotaron 84 en las columnas de petición y escritura. Eran cuentas administrativas distintas.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "INE · Censo de la Sal de 1631, tomo II",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_sal/tomo2.pdf#page=136",
+        "localizador": "P. 132, fol. 229v, «Partido de la ziudad de Burgos». Comprobar el orden de las columnas de ganado."
+      },
+      {
+        "titulo": "INE · Censo de la Sal de 1631, tomo II",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_sal/tomo2.pdf#page=258",
+        "localizador": "P. 254, relación de sal pedida, por auto y por escritura."
+      }
+    ]
+  },
+  {
+    "id": "mod-herencia",
+    "fecha": "1666",
+    "anio": 1666,
+    "titulo": "La herencia de Santiago López Ropero",
+    "texto": "Al morir Santiago López Ropero quedaron bienes cuya posesión se discutió entre Valladolid y Santa María. Francisca Gómez, vecina de la ciudad, litigó con Domingo y Gabriel Gómez, vecinos de la villa. El registro de la Chancillería recuerda que el propio Santiago había sido vecino de ambos lugares. La descripción deja abierta la pregunta que más importaría a quienes pleiteaban, a quién correspondían los bienes.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Cultura · Archivo de la Real Chancillería de Valladolid · Pleito de Francisca Gómez",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12708212",
+        "localizador": "PARES, PL CIVILES,FERNANDO ALONSO (F),CAJA 2031,4. Ficha de 1666, título atribuido."
+      }
+    ]
+  },
+  {
+    "id": "mod-aguilar",
+    "fecha": "1716 y 1742",
+    "anio": 1716,
+    "titulo": "Una boda y dos lugares de nacimiento",
+    "texto": "Juan Manuel Aguilar y Josefa Aguado Pardo se casaron en Santa María del Campo el 28 de abril de 1716, según la genealogía de un pleito de hidalguía de su hijo Miguel. En ese mismo catálogo hay un problema. El título sitúa el nacimiento de Miguel en Lences de Bureba y el relato genealógico lo fecha en Santa María el 14 de febrero de 1717. La discrepancia queda abierta hasta cotejar los testimonios de bautismo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Cultura · Archivo de la Real Chancillería de Valladolid · Pleito de Miguel de Aguilar",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/468802",
+        "localizador": "PARES, SALA DE HIJOSDALGO,CAJA 1100,20, 23-X-1742. Contrastar el título con el apartado «Alcance y Contenido»."
+      }
+    ]
+  },
+  {
+    "id": "mod-remate",
+    "fecha": "Siglo XVIII",
+    "anio": 1755,
+    "titulo": "El último cuerpo de la torre",
+    "texto": "La piedra también cambia. La parte que corona hoy la torre corresponde a una reforma del siglo XVIII. El historiador del arte Miguel Ángel Zalama recoge con cautela la posibilidad de que un terremoto en 1755 arruinara el remate anterior. Esa explicación sigue pendiente de confirmar en las cuentas de la obra. El perfil actual reúne decisiones de artesanos y promotores separados por más de dos siglos.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Miguel Ángel Zalama · Diego de Siloe y la torre de Santa María del Campo (Burgos)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/2689362.pdf#page=7",
+        "localizador": "P. 410 y nota 26. La nota remite a Primitivo Arroyo Gonzalo, pp. 51-52, para la hipótesis del terremoto."
+      }
+    ]
+  },
+  {
+    "id": "mod-esquilones",
+    "fecha": "1769",
+    "anio": 1769,
+    "titulo": "El sonido de los esquilones",
+    "texto": "Una anotación del libro de fábrica, donde se llevaban las cuentas de la parroquia, permite poner nombre a uno de los artesanos que dieron voz a la torre. En 1769, Juan Antonio Alonso hizo varios esquilones para la iglesia de Santa María. Era vecino de Aranda de Duero y trabajaba también para la diócesis de Segovia. El encargo enlazaba al pueblo con otros templos y talleres de Castilla.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Daniel Sanz Platero · Artífices relojeros, campaneros y sus obras",
+        "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/78213/2024_IFESXVIII_Trea_Las-Reales-Sociedades-Economicas-de-Amigos-del-Pais-207-235.pdf?isAllowed=y&sequence=1#page=18",
+        "localizador": "P. 224, nota 42. Archivo General Diocesano de Burgos, libro de fábrica, 1752-1811."
+      }
+    ]
+  },
+  {
+    "id": "mod-grano",
+    "fecha": "Junio de 1791",
+    "anio": 1791,
+    "titulo": "Un pleito por el grano",
+    "texto": "El escribano Julián de Prado, Antonio Mahamud y Martín Manso Santos aparecen en una ejecutoria por hurto de grano. La otra parte incluía a Jacinto Poza, a su mujer Manuela Rojo Calleja y a Valentín Pérez, natural de Albillos. El título que conserva la Chancillería permite reconstruir quiénes intervinieron en el pleito. Atribuirles una condena exigiría leer el fallo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Cultura · Archivo de la Real Chancillería de Valladolid · Ejecutoria sobre hurto de grano",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5832600",
+        "localizador": "PARES, REGISTRO DE EJECUTORIAS,CAJA 3600,63. Junio de 1791, título atribuido."
+      }
+    ]
+  },
+  {
+    "id": "mod-reloj",
+    "fecha": "Febrero de 1798",
+    "anio": 1798,
+    "titulo": "Nueve mil reales para dar la hora",
+    "texto": "Un relojero había dejado a medias el mecanismo de la torre. En febrero de 1798 se concertó con José de Noguero un trabajo que incluía terminar lo que su antecesor no había podido acabar. Se acordaron 9.000 reales de vellón. El protocolo permite conocer el precio y el nombre del artífice. Para fechar la primera campanada de aquel reloj haría falta encontrar la entrega o el pago final.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Daniel Sanz Platero · Artífices relojeros, campaneros y sus obras",
+        "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/78213/2024_IFESXVIII_Trea_Las-Reales-Sociedades-Economicas-de-Amigos-del-Pais-207-235.pdf?isAllowed=y&sequence=1#page=7",
+        "localizador": "P. 213, nota 14 y tabla en p. 222. Archivo Histórico Provincial de Burgos, protocolo notarial 1708, ff. 9-10v."
+      }
+    ]
+  },
+  {
+    "id": "mod-torremoronta",
+    "fecha": "1512-1518",
+    "anio": 1512,
+    "titulo": "Lo que se compraba al comprar Torremoronta",
+    "texto": "El concejo adquirió Torremoronta a Francisco de Barahona, también llamado Varona, y María de Herrera. La operación comprendía molinos, viñas, prados y tierras. Dos historiadores dan fechas y precios distintos para la autorización. Las diferencias podrían corresponder a trámites sucesivos. En 1518, una cédula confirmó el acuerdo con Palenzuela sobre los límites y el reparto de terrenos. Para situar un lindero se recurrió incluso a unas piedras en un pequeño monte blanco.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Fray Valentín de la Cruz · Notas para la historia de Santa María del Campo",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=15",
+        "localizador": "Pp. 598-599. Autorización de 5-II-1512 por dos millones de maravedíes, según el autor."
+      },
+      {
+        "titulo": "Luciano Huidobro Serna · Historia del partido de Baltanás",
+        "url": "https://www.tellotellez.com/wp-content/uploads/2020/12/16.pdf#page=235",
+        "localizador": "Pp. 223-224. Facultad de 1-IV-1513 por 2.100.000 maravedíes, cédula de 30-I-1518 y referencia al Archivo de Palenzuela."
+      }
+    ]
+  },
+  {
+    "id": "mod-escudos",
+    "fecha": "Primer tercio del siglo XVII",
+    "anio": 1618,
+    "titulo": "La pregunta de los escudos raspados",
+    "texto": "¿De quién eran las armas borradas en las puertas de la villa? Al describir las torres, fray Valentín de la Cruz propuso que había sido el duque de Lerma quien hizo grabar los emblemas de su familia, y que los vecinos los rasparon después de su caída en 1618. La venta de la jurisdicción al duque está documentada. La identidad de quienes tallaron o borraron los escudos sigue siendo una hipótesis.",
+    "certeza": "interpretación",
+    "fuentes": [
+      {
+        "titulo": "Fray Valentín de la Cruz · Notas para la historia de Santa María del Campo",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=17",
+        "localizador": "Pp. 600-601. El autor plantea el vínculo con Lerma como conjetura."
+      },
+      {
+        "titulo": "Alberto Marcos Martín · La venta al duque de Lerma de las once villas de behetría de Castilla la Vieja",
+        "url": "https://www.tellotellez.com/wp-content/uploads/2020/12/74.pdf#page=89",
+        "localizador": "P. 88, nota 74, para la escritura de venta."
+      }
+    ]
+  },
+  {
+    "id": "mod-floridablanca",
+    "fecha": "1787",
+    "anio": 1787,
+    "titulo": "Una villa de 1.203 personas",
+    "texto": "En el censo de Floridablanca, Santa María aparece bajo el señorío del duque de Medinaceli. Sus 1.203 habitantes se reparten entre 588 varones y 615 mujeres. La primera franja de edad, la de los menores de siete años, reúne a 237 niños y niñas. El recuento de ocupaciones distingue a 191 jornaleros de 61 labradores. También anota cuatro escribanos y diez estudiantes. Por una vez podemos mirar a la vez la edad de los vecinos y los oficios que se ejercían en el pueblo.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "INE · Censo de 1787 «Floridablanca», tomo III A, Burgos",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_floridablanca/tomo3a.pdf#page=488",
+        "localizador": "Pp. 2248-2249, ficha 902, municipio 350. Referencia al nomenclátor y fotograma INE 05-0167."
+      },
+      {
+        "titulo": "INE · Censo de 1787 «Floridablanca», tomo III A, Burgos",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_floridablanca/tomo3a.pdf#page=588",
+        "localizador": "P. 2348, cuadro 3, columna superior 902. Estado civil, edad y sexo."
+      },
+      {
+        "titulo": "INE · Censo de 1787 «Floridablanca», tomo III A, Burgos",
+        "url": "https://www.ine.es/prodyser/pubweb/censo_floridablanca/tomo3a.pdf#page=665",
+        "localizador": "P. 2425, cuadro 4, columna inferior 902. Ocupaciones."
+      }
+    ]
+  },
+  {
+    "id": "mod-pulpito",
+    "fecha": "Comienzos del siglo XVI",
+    "anio": 1500,
+    "titulo": "Desde el púlpito hasta el coro",
+    "texto": "En el interior de la Asunción, los dibujos del púlpito combinan motivos geométricos, hojas y tracerías góticas. La pieza es de comienzos del siglo XVI. El tornavoz que cubre al predicador se añadió después. Si se dirige la mirada hacia el coro, los veinte asientos de nogal ofrecen otro repertorio de figuras vegetales y fantásticas. La colección parroquial conserva además tapices flamencos del siglo XVI.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Elena Martín Martínez de Simón · La iglesia de la Asunción de Nuestra Señora de Santa María del Campo",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/9b5ac5bd-5746-46ed-ab33-32836f681a62/content#page=8",
+        "localizador": "Boletín de la Institución Fernán González, 249 (2014), pp. 520-521. Púlpito, tornavoz, sillería y decoración."
+      },
+      {
+        "titulo": "Museos de la Archidiócesis de Burgos · Parroquia de la Asunción",
+        "url": "https://arsmuseorum.com/templos-en-red/parroquia-de-la-asuncion-de-nuestra-senora-de-santa-maria-del-campo/",
+        "localizador": "Descripción del museo, tapices, púlpito y coro."
+      }
+    ]
+  },
+  {
+    "id": "mod-mecenas",
+    "fecha": "Primer cuarto del siglo XVI",
+    "anio": 1515,
+    "titulo": "Francisco de Barahona y María de Herrera",
+    "texto": "A los pies de la escalera que sube al presbiterio descansan dos figuras. La armadura y el amplio manto distinguen a Francisco de Barahona y María de Herrera, mecenas de la iglesia y protagonistas de la venta de Torremoronta. El sepulcro se ha vinculado a la escuela de Felipe Bigarny. En la misma parroquia, dos escenas de la vida de san Juan Bautista, su bautismo de Cristo y su martirio, se atribuyen a Pedro Berruguete.",
+    "certeza": "documentado",
+    "fuentes": [
+      {
+        "titulo": "Elena Martín Martínez de Simón · La iglesia de la Asunción de Nuestra Señora de Santa María del Campo",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/9b5ac5bd-5746-46ed-ab33-32836f681a62/content#page=9",
+        "localizador": "P. 521. Datación del sepulcro y atribuciones del retablo de San Juan Bautista."
+      },
+      {
+        "titulo": "Fray Valentín de la Cruz · Notas para la historia de Santa María del Campo",
+        "url": "https://riubu.ubu.es/server/api/core/bitstreams/7257517f-47d1-4b97-a904-efcdac18c6ab/content#page=15",
+        "localizador": "P. 598. Titulares de Torremoronta y sepulturas."
+      }
+    ]
+  }
+]

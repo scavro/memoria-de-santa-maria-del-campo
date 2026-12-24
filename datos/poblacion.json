@@ -1,0 +1,284 @@
+[
+  {
+    "anio": 1842,
+    "habitantes": 991,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1877,
+    "habitantes": 1222,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1887,
+    "habitantes": 1155,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1897,
+    "habitantes": 1235,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1900,
+    "habitantes": 1255,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1910,
+    "habitantes": 1338,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1920,
+    "habitantes": 1326,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1930,
+    "habitantes": 1406,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1940,
+    "habitantes": 1454,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1950,
+    "habitantes": 1327,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1960,
+    "habitantes": 1290,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1970,
+    "habitantes": 900,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1981,
+    "habitantes": 803,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1991,
+    "habitantes": 749,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 2001,
+    "habitantes": 710,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 2011,
+    "habitantes": 622,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 2021,
+    "habitantes": 517,
+    "fuente": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=09&codigoMunicipio=350",
+    "serie": "censo"
+  },
+  {
+    "anio": 1996,
+    "habitantes": 730,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 1998,
+    "habitantes": 725,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 1999,
+    "habitantes": 732,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2000,
+    "habitantes": 727,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2001,
+    "habitantes": 732,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2002,
+    "habitantes": 728,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2003,
+    "habitantes": 715,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2004,
+    "habitantes": 693,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2005,
+    "habitantes": 697,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2006,
+    "habitantes": 683,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2007,
+    "habitantes": 653,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2008,
+    "habitantes": 677,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2009,
+    "habitantes": 700,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2010,
+    "habitantes": 652,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2011,
+    "habitantes": 629,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2012,
+    "habitantes": 633,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2013,
+    "habitantes": 627,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2014,
+    "habitantes": 618,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2015,
+    "habitantes": 595,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2016,
+    "habitantes": 584,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2017,
+    "habitantes": 558,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2018,
+    "habitantes": 537,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2019,
+    "habitantes": 527,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2020,
+    "habitantes": 517,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2021,
+    "habitantes": 518,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2022,
+    "habitantes": 516,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2023,
+    "habitantes": 509,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2024,
+    "habitantes": 523,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2025,
+    "habitantes": 508,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  },
+  {
+    "anio": 2026,
+    "habitantes": 489,
+    "fuente": "https://www.ine.es/jaxiT3/Tabla.htm?t=2862",
+    "serie": "padron"
+  }
+]

@@ -1,0 +1,407 @@
+{
+  "noche": {
+    "autor": "Naledi999",
+    "titulo": "Iglesia de Nuestra Señora de la Asunción (Santa María del Campo).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_(Santa_Mar%C3%ADa_del_Campo).jpg",
+    "fecha": "2018-09-21",
+    "id": 102154577
+  },
+  "muralla": {
+    "autor": "Luis Rogelio HM",
+    "titulo": "Santa Maria del Campo - 001.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_001.jpg",
+    "fecha": "2019-10-15 13:29:17",
+    "id": 106110156
+  },
+  "calle": {
+    "autor": "Luis Rogelio HM",
+    "titulo": "Santa Maria del Campo - 003.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_003.jpg",
+    "fecha": "2019-10-15 13:06:07",
+    "id": 106110164
+  },
+  "torre": {
+    "autor": "Luis Rogelio HM",
+    "titulo": "Santa Maria del Campo - 005.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_005.jpg",
+    "fecha": "2019-10-15 13:06:50",
+    "id": 106110214
+  },
+  "arco": {
+    "autor": "Luis Rogelio HM",
+    "titulo": "Santa Maria del Campo - 025.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_025.jpg",
+    "fecha": "2019-10-15 13:21:44",
+    "id": 106110343
+  },
+  "puente": {
+    "autor": "TurismoRuralArlanza",
+    "titulo": "Puente Río Arlanza Escuderos.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Puente_R%C3%ADo_Arlanza_Escuderos.jpg",
+    "fecha": "2021-06-03 12:15:20",
+    "id": 106231421
+  },
+  "escuderos": {
+    "autor": "TurismoRuralArlanza",
+    "titulo": "SantaMaríaDelCampo ErmitaEscuderos Aérea.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:SantaMar%C3%ADaDelCampo_ErmitaEscuderos_A%C3%A9rea.jpg",
+    "fecha": "2021-06-04 17:18:10",
+    "id": 106272040
+  },
+  "tejados": {
+    "autor": "Elpata33",
+    "titulo": "135 Santa María del Campo. Vista general de la localidad ( zona oeste ).JPG",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:135_Santa_Mar%C3%ADa_del_Campo._Vista_general_de_la_localidad_(_zona_oeste_).JPG",
+    "fecha": "2015-08-30 13:14:21",
+    "id": 46638885
+  },
+  "perfil": {
+    "autor": "Rowanwindwhistler",
+    "titulo": "SantaMaríaDelCampo20130912135154P1170884.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:SantaMar%C3%ADaDelCampo20130912135154P1170884.jpg",
+    "fecha": "2013-09-12 13:51:54",
+    "id": 28275939
+  },
+  "cordon": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38977569541).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38977569541).jpg",
+    "fecha": "2017-12-11 07:34",
+    "id": 67179119
+  },
+  "vega": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (24100263647).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(24100263647).jpg",
+    "fecha": "2017-12-10 19:27",
+    "id": 67179158
+  },
+  "fuente": {
+    "autor": "Elpata33",
+    "titulo": "106 Santa María del Campo. Arco de la Fuente de la muralla.JPG",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:106_Santa_Mar%C3%ADa_del_Campo._Arco_de_la_Fuente_de_la_muralla.JPG",
+    "fecha": "2014-04-17 08:40:52",
+    "id": 46638883
+  },
+  "plazuela": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38920734752).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38920734752).jpg",
+    "fecha": "2017-12-10 13:01",
+    "id": 67179152
+  },
+  "campos": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38956864581).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38956864581).jpg",
+    "fecha": "2017-12-10 13:02",
+    "id": 67179154
+  },
+  "iglesia": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (25085262508).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(25085262508).jpg",
+    "fecha": "2017-12-10 13:01",
+    "id": 67179147
+  },
+  "pueblo": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38056697125).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38056697125).jpg",
+    "fecha": "2017-12-09 22:02",
+    "id": 67179189
+  },
+  "casas": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38977563291).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38977563291).jpg",
+    "fecha": "2017-12-11 07:34",
+    "id": 67179105
+  },
+  "cabecera": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (27187662449).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(27187662449).jpg",
+    "fecha": "2017-12-10 19:27",
+    "id": 67179114
+  },
+  "boveda": {
+    "autor": "Zarateman",
+    "titulo": "Santa Maria del Campo - Iglesia de la Asunción de Nuestra Señora 22.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_Iglesia_de_la_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_22.jpg",
+    "fecha": "2010-04-25",
+    "id": 10121444
+  },
+  "retablo": {
+    "autor": "Zarateman",
+    "titulo": "Santa Maria del Campo - Iglesia de la Asunción de Nuestra Señora 23.jpg",
+    "licencia": "CC BY-SA 3.0 es",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_Iglesia_de_la_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_23.jpg",
+    "fecha": "2011-09-24",
+    "id": 16669599
+  },
+  "coro": {
+    "autor": "Zarateman",
+    "titulo": "Santa Maria del Campo - Iglesia de la Asunción de Nuestra Señora 20.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_Iglesia_de_la_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_20.jpg",
+    "fecha": "2016-08-06",
+    "id": 50510349
+  },
+  "fiesta": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38249002914).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38249002914).jpg",
+    "fecha": "2017-12-10 19:29",
+    "id": 67179143
+  },
+  "madera": {
+    "autor": "GFreihalter",
+    "titulo": "Santa María del Campo Asunción de Nuestra Señora b03.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_b03.jpg",
+    "fecha": "2016-04-06",
+    "id": 50504103
+  },
+  "pila": {
+    "autor": "GFreihalter",
+    "titulo": "Santa María del Campo Asunción de Nuestra Señora 576.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_576.jpg",
+    "fecha": "2016-04-04",
+    "id": 50504216
+  },
+  "roseton": {
+    "autor": "Zarateman",
+    "titulo": "Santa Maria del Campo - Iglesia de la Asunción de Nuestra Señora 12.jpg",
+    "licencia": "CC BY-SA 3.0 es",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_Iglesia_de_la_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_12.jpg",
+    "fecha": "2011-09-24",
+    "id": 16669433
+  },
+  "ayuntamiento": {
+    "autor": "Zarateman",
+    "titulo": "Santa María del Campo - Ayuntamiento.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_-_Ayuntamiento.jpg",
+    "fecha": "2015-04-04",
+    "id": 39382820
+  },
+  "patio": {
+    "autor": "Luis Rogelio HM",
+    "titulo": "Santa Maria del Campo - 018.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_018.jpg",
+    "fecha": "2019-10-15 13:15:10",
+    "id": 106110327
+  },
+  "arcos": {
+    "autor": "Luis Rogelio HM",
+    "titulo": "Santa Maria del Campo - 013.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_013.jpg",
+    "fecha": "2019-10-15 13:09:07",
+    "id": 106110322
+  },
+  "vegalado": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (24100267837).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(24100267837).jpg",
+    "fecha": "2017-12-10 19:27",
+    "id": 67179159
+  },
+  "portico": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38956877111).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38956877111).jpg",
+    "fecha": "2017-12-10 13:02",
+    "id": 67179195
+  },
+  "relieve": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (27200301699).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(27200301699).jpg",
+    "fecha": "2017-12-11 07:34",
+    "id": 67179118
+  },
+  "plaza": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38056673585).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38056673585).jpg",
+    "fecha": "2017-12-09 22:01",
+    "id": 67179185
+  },
+  "claustro": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (24100285347).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(24100285347).jpg",
+    "fecha": "2017-12-10 19:28",
+    "id": 67179135
+  },
+  "ventanas": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38240826434).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38240826434).jpg",
+    "fecha": "2017-12-10 13:01",
+    "id": 67179153
+  },
+  "campanas": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (27176661019).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(27176661019).jpg",
+    "fecha": "2017-12-10 09:40",
+    "id": 67179178
+  },
+  "senda": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (27187681929).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(27187681929).jpg",
+    "fecha": "2017-12-10 19:28",
+    "id": 67179168
+  },
+  "piedra": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (25071621238).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(25071621238).jpg",
+    "fecha": "2017-12-09 22:01",
+    "id": 67179190
+  },
+  "luz": {
+    "autor": "Zarateman",
+    "titulo": "Santa Maria del Campo - Iglesia de la Asunción de Nuestra Señora 21.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Campo_-_Iglesia_de_la_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_21.jpg",
+    "fecha": "2016-08-06",
+    "id": 50510348
+  },
+  "torrefrente": {
+    "autor": "Rowanwindwhistler",
+    "titulo": "SantaMaríaDelCampo20130912132811SAM 3545.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:SantaMar%C3%ADaDelCampo20130912132811SAM_3545.jpg",
+    "fecha": "2013-09-12 13:28:11",
+    "id": 28275714
+  },
+  "detalle": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38977559041).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38977559041).jpg",
+    "fecha": "2017-12-11 07:33",
+    "id": 67179123
+  },
+  "tallado": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (25081978688).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(25081978688).jpg",
+    "fecha": "2017-12-10 09:39",
+    "id": 67179164
+  },
+  "costana": {
+    "autor": "Rowanwindwhistler",
+    "titulo": "SantaMaríaDelCampo20130912134923P1170883.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:SantaMar%C3%ADaDelCampo20130912134923P1170883.jpg",
+    "fecha": "2013-09-12 13:49:23",
+    "id": 28275929
+  },
+  "silleria": {
+    "autor": "GFreihalter",
+    "titulo": "Santa María del Campo Asunción de Nuestra Señora 603.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_Asunci%C3%B3n_de_Nuestra_Se%C3%B1ora_603.jpg",
+    "fecha": "2016-04-04",
+    "id": 50504034
+  },
+  "caserios": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38091274345).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38091274345).jpg",
+    "fecha": "2017-12-11 07:33",
+    "id": 67179093
+  },
+  "cordon-fachada": {
+    "autor": "santiago lopez-pastor from España",
+    "titulo": "Santa María del Campo (38091296645).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Campo_(38091296645).jpg",
+    "fecha": "2017-12-11 07:34",
+    "id": 67179156
+  }
+}
